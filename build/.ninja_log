@@ -1,0 +1,133 @@
+# ninja log v7
+227	1270	8171739528135281	CMakeFiles/CornishRoom.dir/src/trans.cpp.obj	bff3d30c71dd7c79
+277	2529	8171607524908558	CMakeFiles/imgui.dir/external/imgui/backends/imgui_impl_opengl3.cpp.obj	70f78b79b918ab34
+217	2792	8171607524312306	CMakeFiles/imgui.dir/external/imgui/backends/imgui_impl_sdl3.cpp.obj	b3d7e9c3f14070b3
+71	3374	8171607522848047	CMakeFiles/imgui.dir/external/imgui/imgui_tables.cpp.obj	94428c51abd6112b
+48	4924	8171607522626058	CMakeFiles/imgui.dir/external/imgui/imgui_draw.cpp.obj	bc6eb2fe62cf1d5e
+126	4981	8171607523400002	CMakeFiles/imgui.dir/external/imgui/imgui_widgets.cpp.obj	651322fc6d13ae8f
+271	5009	8174274282673102	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	1465f8a75fdee05
+26	7061	8171607522399765	CMakeFiles/imgui.dir/external/imgui/imgui.cpp.obj	39b37362952f6b71
+7062	7492	8171607592756656	libimgui.a	aa05b974f31558eb
+5010	5801	8174274330058872	bin/CornishRoom.exe	20a298cbcf871327
+246	833	8174971355378721	build.ninja	9552e25531acd81f
+246	833	8174971355285929	C:/Users/Amethyst/Desktop/Cornish Room/build/cmake_install.cmake	9552e25531acd81f
+32	227	8174971349786811	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+368	1866	8171614611286761	CMakeFiles/CornishRoom.dir/src/texture/texture_sampler.cpp.obj	fda153720261e0a9
+283	1890	8171762336343534	CMakeFiles/CornishRoom.dir/src/texture/texture.cpp.obj	31014eb90c0bc6a
+326	2434	8171614610876736	CMakeFiles/CornishRoom.dir/src/texture/texture_library.cpp.obj	42f638ee8090a61c
+196	2517	8171614609567803	CMakeFiles/CornishRoom.dir/src/loaders/imtl_loader.cpp.obj	10c604ea73e91cea
+217	2678	8171614609780986	CMakeFiles/CornishRoom.dir/src/loaders/mtl_loader.cpp.obj	54f1e31d6f4a4163
+192	2608	8171655935018276	CMakeFiles/CornishRoom.dir/src/loaders/obj_loader.cpp.obj	13259bc74d4ecb04
+253	3730	8172704599182845	CMakeFiles/CornishRoom.dir/src/pull/scene.cpp.obj	faabf4eb8b90ab34
+512	3495	8174145905922109	CMakeFiles/CornishRoom.dir/src/render/barycentricRasterizer.cpp.obj	c9ea44d27c42f4ab
+219	2263	8172419405495261	CMakeFiles/CornishRoom.dir/src/render/blinnPhongLighting.cpp.obj	33c1401695230463
+262	2280	8172419405935642	CMakeFiles/CornishRoom.dir/src/render/lambertLighting.cpp.obj	67d04c99f3981440
+222	2100	8172421150153832	CMakeFiles/CornishRoom.dir/src/render/phongLighting.cpp.obj	953f169b3461eba8
+320	1412	8172629758590236	CMakeFiles/CornishRoom.dir/src/light/ambientLight.cpp.obj	551a32dc1bdd10b0
+346	1485	8172629758846708	CMakeFiles/CornishRoom.dir/src/light/directionalLight.cpp.obj	5a62481784260423
+454	1553	8172629759930751	CMakeFiles/CornishRoom.dir/src/light/ilightSrc.cpp.obj	85524c5695a58fa9
+237	696	8172635687440569	CMakeFiles/CornishRoom.dir/src/mods/baseMod.cpp.obj	41171ea380ab8874
+258	692	8172635687645920	CMakeFiles/CornishRoom.dir/src/mods/c2ndc.cpp.obj	3972830cd36083a
+279	753	8172635687856455	CMakeFiles/CornishRoom.dir/src/mods/l2w.cpp.obj	25cf6f2ccba5fbc0
+199	536	8172652149072030	CMakeFiles/CornishRoom.dir/src/mods/ndc2s.cpp.obj	41ca78398f7edef5
+365	809	8172635688711324	CMakeFiles/CornishRoom.dir/src/mods/v2c.cpp.obj	e3b61e73445bb4e9
+507	1902	8172629760463868	CMakeFiles/CornishRoom.dir/src/light/pointLight.cpp.obj	5a5720dd8d46696e
+197	1332	8172692018072471	CMakeFiles/CornishRoom.dir/src/light/spotLight.cpp.obj	8e13727950cbc869
+411	1192	8172635689179007	CMakeFiles/CornishRoom.dir/src/mods/w2v.cpp.obj	2094be20cceaebbb
+1809	3526	8172629773502044	CMakeFiles/CornishRoom.dir/src/tex/texture.cpp.obj	815a9b7ba97e7b4d
+374	2915	8174145904545039	CMakeFiles/CornishRoom.dir/src/render/LambertLighting.cpp.obj	27ddc6cd2ee0ea38
+318	805	8172630703649942	CMakeFiles/CornishRoom.dir/src/proj/parrProj.cpp.obj	ee75d1ef4b60da36
+360	1190	8172630704075989	CMakeFiles/CornishRoom.dir/src/proj/persProj.cpp.obj	3de06e8ca9627d5c
+218	1428	8172630702650159	CMakeFiles/CornishRoom.dir/src/math/mat.cpp.obj	f7a237be67042b5f
+244	1575	8172630702918824	CMakeFiles/CornishRoom.dir/src/math/trans.cpp.obj	98278bc6b88fc781
+283	1630	8172630703314745	CMakeFiles/CornishRoom.dir/src/math/vec.cpp.obj	9381504a3b94fb54
+196	1384	8172631182105266	CMakeFiles/CornishRoom.dir/src/cam/cam.cpp.obj	d33477d663133d9e
+320	1469	8172631183336086	CMakeFiles/CornishRoom.dir/src/render/buf.cpp.obj	137b9937a85ee7bd
+310	2900	8174145903918727	CMakeFiles/CornishRoom.dir/src/render/BlinnPhongLighting.cpp.obj	6bbf1bf29dfa9d0f
+410	2911	8174145904911729	CMakeFiles/CornishRoom.dir/src/render/PhongLighting.cpp.obj	13044dd56b8bbc96
+419	948	8172692020296684	CMakeFiles/CornishRoom.dir/src/ray/ray.cpp.obj	5815526105568e48
+192	524	8173391584292133	CMakeFiles/CornishRoom.dir/src/ray/hit.cpp.obj	b4d6133d16e66db1
+255	1253	8173387338299462	CMakeFiles/CornishRoom.dir/src/ray/cameraRayGenerator.cpp.obj	cdc1352a4b8601f3
+198	2040	8173499365811725	CMakeFiles/CornishRoom.dir/src/ray/triangleIntersect.cpp.obj	912ce37d39e5868f
+195	425	8174146040851940	CMakeFiles/CornishRoom.dir/src/render/RayTracingBlinnPhongLighting.cpp.obj	4982e4f5508ae65
+243	2514	8173392185486384	CMakeFiles/CornishRoom.dir/src/render/rayTracer.cpp.obj	403013bc3f50339d
+277	2639	8173387338522700	CMakeFiles/CornishRoom.dir/src/render/monteCarloPathTracer.cpp.obj	4410475396e1c034
+295	2594	8174274282909947	CMakeFiles/CornishRoom.dir/src/render/radiosity.cpp.obj	edad8f425a32e7cb
+263	854	8174145903429923	CMakeFiles/CornishRoom.dir/src/light/ilight.cpp.obj	55311f2a335c5732
+228	829	8174971355378721	build.ninja	9552e25531acd81f
+228	829	8174971355378721	C:/Users/Amethyst/Desktop/Cornish Room/build/cmake_install.cmake	9552e25531acd81f
+6	169	8174971356045662	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+241	1067	8174971358403905	CMakeFiles/CornishRoom.dir/src/light/ambientLight.cpp.obj	551a32dc1bdd10b0
+265	1070	8174971358636897	CMakeFiles/CornishRoom.dir/src/light/areaLight.cpp.obj	51f9e7e5b62a9599
+291	1072	8174971358911212	CMakeFiles/CornishRoom.dir/src/light/directionalLight.cpp.obj	5a62481784260423
+355	1077	8174971359537397	CMakeFiles/CornishRoom.dir/src/light/ilight.cpp.obj	55311f2a335c5732
+922	1427	8174971365212607	CMakeFiles/CornishRoom.dir/src/render/forwardRayTracing.cpp.obj	c4e81db1f298b2b0
+393	1522	8174971359914126	CMakeFiles/CornishRoom.dir/src/light/pointLight.cpp.obj	5a5720dd8d46696e
+447	1575	8174971360461239	CMakeFiles/CornishRoom.dir/src/light/spotLight.cpp.obj	8e13727950cbc869
+538	3117	8174971361371379	CMakeFiles/CornishRoom.dir/src/render/BlinnPhongLighting.cpp.obj	6bbf1bf29dfa9d0f
+576	3206	8174971361751100	CMakeFiles/CornishRoom.dir/src/render/LambertLighting.cpp.obj	27ddc6cd2ee0ea38
+667	3211	8174971362658435	CMakeFiles/CornishRoom.dir/src/render/PhongLighting.cpp.obj	13044dd56b8bbc96
+733	3822	8174971363330897	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+852	3962	8174971364516641	CMakeFiles/CornishRoom.dir/src/render/barycentricRasterizer.cpp.obj	c9ea44d27c42f4ab
+1021	4005	8174971366207708	CMakeFiles/CornishRoom.dir/src/render/radiosity.cpp.obj	edad8f425a32e7cb
+491	6011	8174971360899280	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	1465f8a75fdee05
+6011	6698	8174971416105550	bin/CornishRoom.exe	b792184ec4e0971d
+7	175	8174974580108079	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+189	2245	8174974581937855	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+2245	2914	8174974602485395	bin/CornishRoom.exe	b792184ec4e0971d
+10	184	8174979618142583	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+6	182	8174980188781453	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+7	181	8174980627826637	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+248	2605	8174980630228786	CMakeFiles/CornishRoom.dir/src/render/LambertLighting.cpp.obj	27ddc6cd2ee0ea38
+287	2612	8174980630618500	CMakeFiles/CornishRoom.dir/src/render/PhongLighting.cpp.obj	13044dd56b8bbc96
+216	2618	8174980629914060	CMakeFiles/CornishRoom.dir/src/render/BlinnPhongLighting.cpp.obj	6bbf1bf29dfa9d0f
+7	242	8174981038700639	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+306	2417	8174981041692295	CMakeFiles/CornishRoom.dir/src/render/LambertLighting.cpp.obj	27ddc6cd2ee0ea38
+282	2452	8174981041447953	CMakeFiles/CornishRoom.dir/src/render/BlinnPhongLighting.cpp.obj	6bbf1bf29dfa9d0f
+397	2499	8174981042602983	CMakeFiles/CornishRoom.dir/src/render/PhongLighting.cpp.obj	13044dd56b8bbc96
+432	3076	8174981042952615	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+558	3217	8174981044212478	CMakeFiles/CornishRoom.dir/src/render/radiosity.cpp.obj	edad8f425a32e7cb
+508	3305	8174981043713280	CMakeFiles/CornishRoom.dir/src/render/barycentricRasterizer.cpp.obj	c9ea44d27c42f4ab
+257	5449	8174981041206795	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	1465f8a75fdee05
+5450	6140	8174981093134032	bin/CornishRoom.exe	b792184ec4e0971d
+8	185	8174995187401114	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+249	2601	8174995189814322	CMakeFiles/CornishRoom.dir/src/ray/triangleIntersect.cpp.obj	912ce37d39e5868f
+353	2739	8174995190851292	CMakeFiles/CornishRoom.dir/src/render/LambertLighting.cpp.obj	27ddc6cd2ee0ea38
+313	2769	8174995190447358	CMakeFiles/CornishRoom.dir/src/render/BlinnPhongLighting.cpp.obj	6bbf1bf29dfa9d0f
+401	2862	8174995191331033	CMakeFiles/CornishRoom.dir/src/render/PhongLighting.cpp.obj	13044dd56b8bbc96
+588	3355	8174995193199302	CMakeFiles/CornishRoom.dir/src/render/radiosity.cpp.obj	edad8f425a32e7cb
+449	3363	8174995191903874	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+527	3545	8174995192599337	CMakeFiles/CornishRoom.dir/src/render/barycentricRasterizer.cpp.obj	c9ea44d27c42f4ab
+222	5233	8174995189545710	CMakeFiles/CornishRoom.dir/src/pull/scene.cpp.obj	faabf4eb8b90ab34
+201	5569	8174995189328309	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	1465f8a75fdee05
+5570	6229	8174995243021085	bin/CornishRoom.exe	b792184ec4e0971d
+8	185	8175005526652349	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+223	2486	8175005528788143	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+199	4688	8175005528556831	CMakeFiles/CornishRoom.dir/src/pull/scene.cpp.obj	faabf4eb8b90ab34
+4689	5436	8175005573458887	bin/CornishRoom.exe	b792184ec4e0971d
+6	249	8175009761047041	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+8	192	8175015848873402	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+7	183	8175016063135852	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+8	196	8175016512818175	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+6	191	8175016988387213	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+7	179	8175017054927564	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+8	188	8175017529157476	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+8	179	8175017784818463	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+193	2212	8175017786669854	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+2212	2853	8175017806861248	bin/CornishRoom.exe	b792184ec4e0971d
+23	203	8175059795679377	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+239	2546	8175059797825504	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+2546	3324	8175059820901590	bin/CornishRoom.exe	b792184ec4e0971d
+7	179	8175062958855637	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+196	3080	8175062960742325	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+3081	3908	8175062989593856	bin/CornishRoom.exe	b792184ec4e0971d
+8	193	8175063429096868	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+213	1942	8175063431134195	CMakeFiles/CornishRoom.dir/src/ray/triangleIntersect.cpp.obj	912ce37d39e5868f
+1942	2650	8175063448431666	bin/CornishRoom.exe	b792184ec4e0971d
+9	183	8175088393150746	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+259	3118	8175088395650925	CMakeFiles/CornishRoom.dir/src/render/backwardRayTracing.cpp.obj	8f743101305b2670
+208	5513	8175088395142903	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	1465f8a75fdee05
+8	181	8175088545917572	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+7	185	8175089021185444	C:/Users/Amethyst/Desktop/Cornish Room/build/CMakeFiles/cmake.verify_globs	4d71255537351bf7
+199	2210	8175089023103517	CMakeFiles/CornishRoom.dir/src/ray/triangleIntersect.cpp.obj	912ce37d39e5868f
+2211	2926	8175089043220532	bin/CornishRoom.exe	b792184ec4e0971d

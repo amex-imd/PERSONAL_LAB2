@@ -1,0 +1,36 @@
+# Материалы геометрических тел
+
+newmtl cube
+Ka 0.10 0.10 0.10
+Kd 0.80 0.20 0.15
+Ks 0.70 0.70 0.70
+Ns 64.0
+illum 2
+
+newmtl tetrahedron
+Ka 0.10 0.10 0.10
+Kd 0.20 0.75 0.30
+Ks 0.60 0.60 0.60
+Ns 48.0
+illum 2
+
+newmtl octahedron
+Ka 0.10 0.10 0.10
+Kd 0.20 0.40 0.90
+Ks 0.80 0.80 0.80
+Ns 96.0
+illum 2
+
+newmtl dodecahedron
+Ka 0.10 0.10 0.10
+Kd 0.85 0.65 0.15
+Ks 0.70 0.70 0.70
+Ns 64.0
+illum 2
+
+newmtl sphere
+Ka 0.10 0.10 0.10
+Kd 0.70 0.25 0.75
+Ks 0.90 0.90 0.90
+Ns 128.0
+illum 2

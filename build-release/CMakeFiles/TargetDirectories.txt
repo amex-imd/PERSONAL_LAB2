@@ -1,0 +1,4 @@
+C:/Users/Amethyst/Desktop/Cornish Room/build-release/CMakeFiles/imgui.dir
+C:/Users/Amethyst/Desktop/Cornish Room/build-release/CMakeFiles/CornishRoom.dir
+C:/Users/Amethyst/Desktop/Cornish Room/build-release/CMakeFiles/edit_cache.dir
+C:/Users/Amethyst/Desktop/Cornish Room/build-release/CMakeFiles/rebuild_cache.dir

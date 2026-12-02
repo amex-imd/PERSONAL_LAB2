@@ -1,0 +1,846 @@
+﻿
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\trans.cpp
+EXTENSION: .cpp
+==================================================
+#include "math/trans.h"
+#include "math/vec.h"
+#include "math/mat.h"
+#include <cmath>
+
+namespace IMD
+{
+    Mat4 scale(float scalar){ // Ð’Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ñƒ Ð¼Ð°ÑÑˆÑ‚Ð°Ð±Ð¸Ñ€Ð¾Ð²Ð°Ð½Ð¸Ñ Ð²Ð´Ð¾Ð»ÑŒ Ð²ÑÐµÑ… Ð¾ÑÐµÐ¹ ÐºÐ¾Ð¾Ñ€Ð´Ð¸Ð½Ð°Ñ‚
+        Mat4 res = Mat4::identity();
+        res(0, 0) = scalar;
+        res(1, 1) = scalar;
+        res(2, 2) = scalar;
+        return res;
+    }
+    Mat4 rotateX(float angle){ // Ð’Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ñƒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚Ð° Ð²Ð¾ÐºÑ€ÑƒÐ³ Ð¾ÑÐ¸ X
+        Mat4 res = Mat4::identity();
+        float c = std::cos(angle), s = std::sin(angle);
+        res(1, 1) = c;  res(1, 2) = -s;
+        res(2, 1) = s; res(2, 2) = c;
+        return res;
+    }
+    Mat4 rotateY(float angle){ // Ð’Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ñƒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚Ð° Ð²Ð¾ÐºÑ€ÑƒÐ³ Ð¾ÑÐ¸ Y
+        Mat4 res = Mat4::identity();
+        float c = std::cos(angle), s = std::sin(angle);
+        res(0, 0) = c;  res(0, 2) = s;
+        res(2, 0) = -s; res(2, 2) = c;
+        return res;
+    }
+    Mat4 rotateZ(float angle){ // Ð’Ð¾Ð·Ð²Ñ€Ð°Ñ‰Ð°ÐµÑ‚ Ð¼Ð°Ñ‚Ñ€Ð¸Ñ†Ñƒ Ð¿Ð¾Ð²Ð¾Ñ€Ð¾Ñ‚Ð° Ð²Ð¾ÐºÑ€ÑƒÐ³ Ð¾ÑÐ¸ Z
+        Mat4 res = Mat4::identity();
+        float c = std::cos(angle), s = std::sin(angle);
+        res(0, 0) = c;  res(0, 1) = -s;
+        res(1, 0) = s; res(1, 1) = c;
+        return res;
+    }
+    Mat4 transfer(const Vec3& dist){
+        Mat4 res = Mat4::identity();
+        res(3, 0) = dist.x;
+        res(3, 1) = dist.y;
+        res(3, 2) = dist.z;
+        return res;
+    }
+}
+
+// Ð¢ÐžÐ§ÐšÐ * ÐœÐÐ¢Ð Ð˜Ð¦Ð£
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\loaders\imtl_loader.cpp
+EXTENSION: .cpp
+==================================================
+#include "loaders/imtl_loader.h"
+
+#include <fstream>
+#include <sstream>
+#include <algorithm>
+#include <cctype>
+#include <filesystem>
+
+namespace IMD {
+    namespace {
+        std::string trim(const std::string& s) {
+            const size_t a = s.find_first_not_of(" \t\r\n");
+            if (a == std::string::npos) return {};
+            const size_t b = s.find_last_not_of(" \t\r\n");
+            return s.substr(a, b - a + 1);
+        }
+
+        Vec3 readVec3(std::istringstream& in) {
+            Vec3 v;
+            in >> v.x >> v.y >> v.z;
+            return v;
+        }
+
+        void assignMap(Material& m, const std::string& key, const std::string& value) {
+            if (key == "baseColorMap" || key == "map_Kd") m.baseColorMap.path = value;
+            else if (key == "ambientMap" || key == "map_Ka") m.ambientMap.path = value;
+            else if (key == "specularMap" || key == "map_Ks") m.specularMap.path = value;
+            else if (key == "roughnessMap" || key == "map_Pr") m.roughnessMap.path = value;
+            else if (key == "metallicMap" || key == "map_Pm") m.metallicMap.path = value;
+            else if (key == "normalMap" || key == "map_Bump") m.normalMap.path = value;
+            else if (key == "heightMap" || key == "disp") m.heightMap.path = value;
+            else if (key == "aoMap" || key == "map_AO") m.aoMap.path = value;
+            else if (key == "emissionMap" || key == "map_Ke") m.emissionMap.path = value;
+            else if (key == "opacityMap" || key == "map_d") m.opacityMap.path = value;
+        }
+    }
+
+    bool IMTLLoader::load(const std::string& path, Material& material, std::string* error) const {
+        std::ifstream file(path);
+        if (!file) {
+            if (error) *error = "Cannot open IMTL: " + path;
+            return false;
+        }
+
+        std::string line;
+        size_t lineNumber = 0;
+        while (std::getline(file, line)) {
+            ++lineNumber;
+            line = trim(line);
+            if (line.empty() || line[0] == '#') continue;
+
+            std::istringstream in(line);
+            std::string key;
+            in >> key;
+
+            if (key == "name") {
+                std::getline(in, material.name);
+                material.name = trim(material.name);
+            } else if (key == "baseColor") material.baseColor = readVec3(in);
+            else if (key == "ambientColor") material.ambientColor = readVec3(in);
+            else if (key == "specularColor") material.specularColor = readVec3(in);
+            else if (key == "emissionColor") material.emissionColor = readVec3(in);
+            else if (key == "opacity") in >> material.opacity;
+            else if (key == "shininess") in >> material.shininess;
+            else if (key == "metallic") in >> material.metallic;
+            else if (key == "roughness") in >> material.roughness;
+            else if (key == "reflectivity") in >> material.reflectivity;
+            else if (key == "transmission") in >> material.transmission;
+            else if (key == "ior") in >> material.ior;
+            else if (key == "emissionStrength") in >> material.emissionStrength;
+            else {
+                std::string value;
+                std::getline(in, value);
+                value = trim(value);
+                if (value.size() >= 2 && value.front() == '"' && value.back() == '"')
+                    value = value.substr(1, value.size() - 2);
+                assignMap(material, key, value);
+            }
+
+            if (!in && !in.eof()) {
+                if (error) *error = "Invalid value in " + path + ":" + std::to_string(lineNumber);
+                return false;
+            }
+        }
+
+        const std::filesystem::path base = std::filesystem::absolute(path).parent_path();
+        TextureSlot* slots[] = {
+            &material.baseColorMap, &material.ambientMap, &material.specularMap,
+            &material.roughnessMap, &material.metallicMap, &material.normalMap,
+            &material.heightMap, &material.aoMap, &material.emissionMap,
+            &material.opacityMap
+        };
+        for (TextureSlot* slot : slots) {
+            if (!slot->path.empty()) {
+                std::filesystem::path texturePath(slot->path);
+                if (texturePath.is_relative())
+                    slot->path = (base / texturePath).lexically_normal().string();
+            }
+        }
+
+        auto clamp01 = [](float& v) { v = std::max(0.f, std::min(1.f, v)); };
+        clamp01(material.opacity);
+        clamp01(material.metallic);
+        clamp01(material.roughness);
+        clamp01(material.reflectivity);
+        clamp01(material.transmission);
+        if (material.ior <= 0.f) material.ior = 1.5f;
+        if (material.shininess < 0.f) material.shininess = 0.f;
+        if (material.emissionStrength < 0.f) material.emissionStrength = 0.f;
+        return true;
+    }
+}
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\loaders\mtl_loader.cpp
+EXTENSION: .cpp
+==================================================
+#include "loaders/mtl_loader.h"
+#include "loaders/imtl_loader.h"
+
+#include <fstream>
+#include <sstream>
+#include <filesystem>
+#include <algorithm>
+
+namespace IMD {
+    bool MTLLoader::load(
+        const std::string& path,
+        std::vector<Material>& materials,
+        std::string* error
+    ) const {
+        std::ifstream file(path);
+        if (!file) {
+            if (error) *error = "Cannot open MTL: " + path;
+            return false;
+        }
+
+        const std::filesystem::path base = std::filesystem::absolute(path).parent_path();
+        Material* current = nullptr;
+        std::string line;
+
+        while (std::getline(file, line)) {
+            std::istringstream in(line);
+            std::string key;
+            if (!(in >> key) || key[0] == '#') continue;
+
+            if (key == "newmtl") {
+                std::string name;
+                std::getline(in, name);
+                const size_t first = name.find_first_not_of(" \t\r");
+                const size_t last = name.find_last_not_of(" \t\r");
+                name = first == std::string::npos ? "" : name.substr(first, last - first + 1);
+
+                auto it = std::find_if(materials.begin(), materials.end(),
+                    [&](const Material& m) { return m.name == name; });
+                if (it == materials.end()) {
+                    materials.emplace_back();
+                    current = &materials.back();
+                } else current = &*it;
+
+                *current = Material{};
+                current->name = name;
+                continue;
+            }
+
+            if (!current) continue;
+
+            if (key == "Ka") in >> current->ambientColor.x >> current->ambientColor.y >> current->ambientColor.z;
+            else if (key == "Kd") in >> current->baseColor.x >> current->baseColor.y >> current->baseColor.z;
+            else if (key == "Ks") in >> current->specularColor.x >> current->specularColor.y >> current->specularColor.z;
+            else if (key == "Ke") in >> current->emissionColor.x >> current->emissionColor.y >> current->emissionColor.z;
+            else if (key == "Ns") in >> current->shininess;
+            else if (key == "d") in >> current->opacity;
+            else if (key == "Tr") {
+                float transparency = 0.f;
+                in >> transparency;
+                current->opacity = 1.f - transparency;
+            }
+            else if (key == "Ni") in >> current->ior;
+            else if (key == "Pm") in >> current->metallic;
+            else if (key == "Pr") in >> current->roughness;
+            else if (key == "imtl") {
+                std::string imtl;
+                in >> imtl;
+                IMTLLoader loader;
+                std::string localError;
+                const auto fullPath = (base / imtl).lexically_normal();
+                if (!loader.load(fullPath.string(), *current, &localError)) {
+                    if (error) *error = localError;
+                    return false;
+                }
+            }
+            else if (key == "map_Kd" || key == "map_Ka" || key == "map_Ks" ||
+                     key == "map_Ke" || key == "map_d" || key == "map_Bump" ||
+                     key == "bump" || key == "disp" || key == "map_Pr" ||
+                     key == "map_Pm" || key == "map_AO") {
+                std::string value;
+                std::getline(in, value);
+                const size_t first = value.find_first_not_of(" \t\r");
+                if (first != std::string::npos) value = value.substr(first);
+                // Ð£Ð¿Ñ€Ð¾Ñ‰Ñ‘Ð½Ð½Ñ‹Ð¹ Ñ€Ð°Ð·Ð±Ð¾Ñ€: Ð¸Ð¼Ñ Ñ„Ð°Ð¹Ð»Ð° Ð¿Ð¾ÑÐ»Ðµ Ð¿Ð°Ñ€Ð°Ð¼ÐµÑ‚Ñ€Ð¾Ð² MTL.
+                // ÐŸÐ¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÑŽÑ‚ÑÑ Ð¾Ð±Ñ‹Ñ‡Ð½Ñ‹Ðµ Ð¿ÑƒÑ‚Ð¸ Ð±ÐµÐ· Ð¾Ð¿Ñ†Ð¸Ð¹ map_Kd.
+                if (key == "map_Kd") current->baseColorMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Ka") current->ambientMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Ks") current->specularMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Ke") current->emissionMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_d") current->opacityMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Bump" || key == "bump") current->normalMap.path = (base / value).lexically_normal().string();
+                else if (key == "disp") current->heightMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Pr") current->roughnessMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_Pm") current->metallicMap.path = (base / value).lexically_normal().string();
+                else if (key == "map_AO") current->aoMap.path = (base / value).lexically_normal().string();
+            }
+        }
+
+        for (Material& m : materials) {
+            m.opacity = std::max(0.f, std::min(1.f, m.opacity));
+            m.metallic = std::max(0.f, std::min(1.f, m.metallic));
+            m.roughness = std::max(0.f, std::min(1.f, m.roughness));
+            if (m.ior <= 0.f) m.ior = 1.5f;
+        }
+        return true;
+    }
+}
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\loaders\obj_loader.cpp
+EXTENSION: .cpp
+==================================================
+#include "loaders/obj_loader.h"
+#include "loaders/mtl_loader.h"
+
+#include <fstream>
+#include <sstream>
+#include <filesystem>
+#include <vector>
+#include <string>
+
+namespace IMD {
+    namespace {
+        struct ObjIndex {
+            size_t v = INVALID_INDEX;
+            size_t vt = INVALID_INDEX;
+            size_t vn = INVALID_INDEX;
+        };
+
+        bool parseInteger(const std::string& s, long long& value) {
+            if (s.empty()) return false;
+            try {
+                size_t used = 0;
+                value = std::stoll(s, &used);
+                return used == s.size() && value != 0;
+            } catch (...) { return false; }
+        }
+
+        bool resolveIndex(long long raw, size_t count, size_t& result) {
+            long long index = raw > 0 ? raw - 1 : static_cast<long long>(count) + raw;
+            if (index < 0 || static_cast<size_t>(index) >= count) return false;
+            result = static_cast<size_t>(index);
+            return true;
+        }
+
+        bool parseFaceToken(const std::string& token, const Obj& obj, ObjIndex& out) {
+            const size_t a = token.find('/');
+            const size_t b = a == std::string::npos ? std::string::npos : token.find('/', a + 1);
+
+            std::string sv = token.substr(0, a);
+            std::string st = a == std::string::npos ? "" :
+                token.substr(a + 1, b == std::string::npos ? std::string::npos : b - a - 1);
+            std::string sn = b == std::string::npos ? "" : token.substr(b + 1);
+
+            long long raw = 0;
+            if (!parseInteger(sv, raw) || !resolveIndex(raw, obj.vertices.size(), out.v))
+                return false;
+
+            if (!st.empty()) {
+                if (!parseInteger(st, raw) || !resolveIndex(raw, obj.texCoords.size(), out.vt))
+                    return false;
+            }
+            if (!sn.empty()) {
+                if (!parseInteger(sn, raw) || !resolveIndex(raw, obj.normals.size(), out.vn))
+                    return false;
+            }
+            return true;
+        }
+    }
+
+    bool OBJLoader::load(
+        const std::string& path,
+        Scene& scene,
+        Obj& output,
+        std::string* error
+    ) const {
+        std::ifstream file(path);
+        if (!file) {
+            if (error) *error = "Cannot open OBJ: " + path;
+            return false;
+        }
+
+        Obj model;
+        model.name = std::filesystem::path(path).stem().string();
+        const auto base = std::filesystem::absolute(path).parent_path();
+
+        std::string line;
+        std::string activeMaterial;
+        size_t activeMaterialIndex = INVALID_INDEX;
+
+        while (std::getline(file, line)) {
+            std::istringstream in(line);
+            std::string key;
+            if (!(in >> key) || key[0] == '#') continue;
+
+            if (key == "o" || key == "g") {
+                std::string name;
+                std::getline(in, name);
+                const size_t first = name.find_first_not_of(" \t\r");
+                if (first != std::string::npos && model.name.empty())
+                    model.name = name.substr(first);
+            }
+            else if (key == "v") {
+                Vec3 v;
+                if (!(in >> v.x >> v.y >> v.z)) {
+                    if (error) *error = "Invalid vertex in OBJ: " + path;
+                    return false;
+                }
+                model.vertices.push_back(v);
+            }
+            else if (key == "vn") {
+                Vec3 n;
+                if (!(in >> n.x >> n.y >> n.z)) {
+                    if (error) *error = "Invalid normal in OBJ: " + path;
+                    return false;
+                }
+                model.normals.push_back(n.normalize());
+            }
+            else if (key == "vt") {
+                Vec2 uv;
+                if (!(in >> uv.x >> uv.y)) {
+                    if (error) *error = "Invalid texture coordinate in OBJ: " + path;
+                    return false;
+                }
+                model.texCoords.push_back(uv);
+            }
+            else if (key == "mtllib") {
+                std::string mtlName;
+                while (in >> mtlName) {
+                    MTLLoader loader;
+                    std::string localError;
+                    const auto fullPath = (base / mtlName).lexically_normal();
+                    if (!loader.load(fullPath.string(), scene.materials(), &localError)) {
+                        if (error) *error = localError;
+                        return false;
+                    }
+                }
+            }
+            else if (key == "usemtl") {
+                std::getline(in, activeMaterial);
+                const size_t first = activeMaterial.find_first_not_of(" \t\r");
+                const size_t last = activeMaterial.find_last_not_of(" \t\r");
+                activeMaterial = first == std::string::npos ? "" :
+                    activeMaterial.substr(first, last - first + 1);
+                activeMaterialIndex = scene.findMaterial(activeMaterial);
+            }
+            else if (key == "f") {
+                std::vector<ObjIndex> polygon;
+                std::string token;
+                while (in >> token) {
+                    ObjIndex index;
+                    if (!parseFaceToken(token, model, index)) {
+                        if (error) *error = "Invalid face index in OBJ: " + path;
+                        return false;
+                    }
+                    polygon.push_back(index);
+                }
+
+                if (polygon.size() < 3) {
+                    if (error) *error = "Face has fewer than 3 vertices in OBJ: " + path;
+                    return false;
+                }
+
+                // Ð¢Ñ€Ð¸Ð°Ð½Ð³ÑƒÐ»ÑÑ†Ð¸Ñ Ð²Ñ‹Ð¿ÑƒÐºÐ»Ð¾Ð³Ð¾ n-ÑƒÐ³Ð¾Ð»ÑŒÐ½Ð¸ÐºÐ° Ð²ÐµÐµÑ€Ð¾Ð¼.
+                for (size_t i = 1; i + 1 < polygon.size(); ++i) {
+                    const ObjIndex a = polygon[0];
+                    const ObjIndex b = polygon[i];
+                    const ObjIndex c = polygon[i + 1];
+
+                    model.triangles.emplace_back(
+                        std::array<size_t, 3>{a.v, b.v, c.v},
+                        std::array<size_t, 3>{a.vt, b.vt, c.vt},
+                        std::array<size_t, 3>{a.vn, b.vn, c.vn},
+                        activeMaterialIndex
+                    );
+                }
+            }
+        }
+
+        if (model.vertices.empty() || model.triangles.empty()) {
+            if (error) *error = "OBJ contains no renderable geometry: " + path;
+            return false;
+        }
+        if (!model.validate()) {
+            if (error) *error = "OBJ contains invalid geometry indices: " + path;
+            return false;
+        }
+
+        output = std::move(model);
+        return true;
+    }
+}
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\texture\texture.cpp
+EXTENSION: .cpp
+==================================================
+#include "texture/texture.h"
+
+#include <fstream>
+#include <stdexcept>
+#include <limits>
+#include <algorithm>
+#include <cctype>
+
+namespace IMD {
+    namespace {
+        uint16_t readU16(std::istream& in) {
+            unsigned char b[2]{};
+            in.read(reinterpret_cast<char*>(b), 2);
+            return static_cast<uint16_t>(b[0] | (static_cast<uint16_t>(b[1]) << 8));
+        }
+
+        uint32_t readU32(std::istream& in) {
+            unsigned char b[4]{};
+            in.read(reinterpret_cast<char*>(b), 4);
+            return static_cast<uint32_t>(b[0]) |
+                   (static_cast<uint32_t>(b[1]) << 8) |
+                   (static_cast<uint32_t>(b[2]) << 16) |
+                   (static_cast<uint32_t>(b[3]) << 24);
+        }
+
+        std::string ppmToken(std::istream& in) {
+            std::string token;
+            char c = 0;
+
+            while (in.get(c)) {
+                if (std::isspace(static_cast<unsigned char>(c)))
+                    continue;
+                if (c == '#') {
+                    in.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+                    continue;
+                }
+                token += c;
+                break;
+            }
+
+            while (in.get(c)) {
+                if (std::isspace(static_cast<unsigned char>(c))) {
+                    if (c == '\r' && in.peek() == '\n') in.get();
+                    break;
+                }
+                token += c;
+            }
+            return token;
+        }
+
+        uint8_t scaleSample(int value, int maxValue) {
+            value = std::max(0, std::min(value, maxValue));
+            return static_cast<uint8_t>((value * 255 + maxValue / 2) / maxValue);
+        }
+    }
+
+    Texture::Texture(size_t width, size_t height) {
+        create(width, height);
+    }
+
+    void Texture::create(size_t width, size_t height, const ColorRGBA8& fill) {
+        if (width == 0 || height == 0 || width > 100000 || height > 100000 ||
+            width > std::numeric_limits<size_t>::max() / height)
+            throw std::invalid_argument("Texture: invalid dimensions");
+
+        __width = width;
+        __height = height;
+        __pixels.assign(width * height, fill);
+    }
+
+    void Texture::clear() noexcept {
+        __width = __height = 0;
+        __pixels.clear();
+    }
+
+    const ColorRGBA8& Texture::pixel(size_t x, size_t y) const {
+        if (x >= __width || y >= __height)
+            throw std::out_of_range("Texture: pixel index out of range");
+        return __pixels[y * __width + x];
+    }
+
+    ColorRGBA8& Texture::pixel(size_t x, size_t y) {
+        if (x >= __width || y >= __height)
+            throw std::out_of_range("Texture: pixel index out of range");
+        return __pixels[y * __width + x];
+    }
+
+    bool Texture::load(const std::string& path, std::string* error) {
+        auto fail = [&](const std::string& message) {
+            clear();
+            if (error) *error = message;
+            return false;
+        };
+
+        std::ifstream in(path, std::ios::binary);
+        if (!in)
+            return fail("Cannot open image: " + path);
+
+        char signature[2]{};
+        in.read(signature, 2);
+        if (!in)
+            return fail("Invalid image: " + path);
+        in.seekg(0);
+
+        // BMP: Ð¿Ð¾Ð´Ð´ÐµÑ€Ð¶Ð¸Ð²Ð°ÑŽÑ‚ÑÑ Ð½ÐµÑÐ¶Ð°Ñ‚Ñ‹Ðµ 24- Ð¸ 32-Ð±Ð¸Ñ‚Ð½Ñ‹Ðµ Ð¸Ð·Ð¾Ð±Ñ€Ð°Ð¶ÐµÐ½Ð¸Ñ.
+        if (signature[0] == 'B' && signature[1] == 'M') {
+            in.seekg(10);
+            uint32_t pixelOffset = readU32(in);
+            uint32_t dibSize = readU32(in);
+            if (dibSize < 40)
+                return fail("Unsupported BMP header");
+
+            int32_t width = static_cast<int32_t>(readU32(in));
+            int32_t signedHeight = static_cast<int32_t>(readU32(in));
+            uint16_t planes = readU16(in);
+            uint16_t bpp = readU16(in);
+            uint32_t compression = readU32(in);
+
+            if (width <= 0 || signedHeight == 0 || planes != 1 ||
+                (bpp != 24 && bpp != 32) || compression != 0)
+                return fail("Unsupported BMP format (need uncompressed 24/32-bit BMP)");
+
+            size_t height = static_cast<size_t>(signedHeight < 0 ? -static_cast<int64_t>(signedHeight) : signedHeight);
+            size_t w = static_cast<size_t>(width);
+            if (w > 100000 || height > 100000 || w > std::numeric_limits<size_t>::max() / height)
+                return fail("BMP dimensions are too large");
+
+            const size_t bytesPerPixel = bpp / 8;
+            const size_t rowStride = ((w * bytesPerPixel + 3) / 4) * 4;
+            std::vector<unsigned char> row(rowStride);
+            create(w, height);
+            in.seekg(pixelOffset);
+
+            for (size_t fileY = 0; fileY < height; ++fileY) {
+                in.read(reinterpret_cast<char*>(row.data()), static_cast<std::streamsize>(rowStride));
+                if (!in)
+                    return fail("Unexpected end of BMP data");
+
+                size_t y = signedHeight > 0 ? height - 1 - fileY : fileY;
+                for (size_t x = 0; x < w; ++x) {
+                    const size_t p = x * bytesPerPixel;
+                    __pixels[y * w + x] = {
+                        row[p + 2], row[p + 1], row[p],
+                        bytesPerPixel == 4 ? row[p + 3] : static_cast<uint8_t>(255)
+                    };
+                }
+            }
+            return true;
+        }
+
+        // PPM: P3 (Ñ‚ÐµÐºÑÑ‚Ð¾Ð²Ñ‹Ð¹) Ð¸ P6 (Ð±Ð¸Ð½Ð°Ñ€Ð½Ñ‹Ð¹).
+        std::string magic = ppmToken(in);
+        if (magic == "P3" || magic == "P6") {
+            try {
+                size_t w = static_cast<size_t>(std::stoul(ppmToken(in)));
+                size_t h = static_cast<size_t>(std::stoul(ppmToken(in)));
+                int maxValue = std::stoi(ppmToken(in));
+
+                if (!w || !h || w > 100000 || h > 100000 ||
+                    w > std::numeric_limits<size_t>::max() / h ||
+                    maxValue <= 0 || maxValue > 65535)
+                    return fail("Invalid PPM dimensions or max value");
+
+                create(w, h);
+                if (magic == "P3") {
+                    for (size_t i = 0; i < w * h; ++i) {
+                        int r = std::stoi(ppmToken(in));
+                        int g = std::stoi(ppmToken(in));
+                        int b = std::stoi(ppmToken(in));
+                        __pixels[i] = { scaleSample(r, maxValue), scaleSample(g, maxValue),
+                                        scaleSample(b, maxValue), 255 };
+                    }
+                } else {
+                    const bool wide = maxValue > 255;
+                    for (size_t i = 0; i < w * h; ++i) {
+                        int c[3]{};
+                        for (int k = 0; k < 3; ++k) {
+                            int hi = in.get();
+                            if (hi == EOF) return fail("Unexpected end of PPM data");
+                            if (wide) {
+                                int lo = in.get();
+                                if (lo == EOF) return fail("Unexpected end of PPM data");
+                                c[k] = (hi << 8) | lo;
+                            } else c[k] = hi;
+                        }
+                        __pixels[i] = { scaleSample(c[0], maxValue), scaleSample(c[1], maxValue),
+                                        scaleSample(c[2], maxValue), 255 };
+                    }
+                }
+                return true;
+            } catch (...) {
+                return fail("Malformed PPM image");
+            }
+        }
+
+        return fail("Unsupported image format: " + path + " (supported: BMP, PPM P3/P6)");
+    }
+
+    bool Texture::savePPM(const std::string& path, std::string* error) const {
+        std::ofstream out(path, std::ios::binary);
+        if (!out) {
+            if (error) *error = "Cannot write image: " + path;
+            return false;
+        }
+        out << "P6\n" << __width << " " << __height << "\n255\n";
+        for (const auto& p : __pixels) {
+            const char rgb[3] = { static_cast<char>(p.r), static_cast<char>(p.g), static_cast<char>(p.b) };
+            out.write(rgb, 3);
+        }
+        if (!out) {
+            if (error) *error = "Failed while writing image: " + path;
+            return false;
+        }
+        return true;
+    }
+}
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\texture\texture_library.cpp
+EXTENSION: .cpp
+==================================================
+#include "texture/texture_library.h"
+
+#include <filesystem>
+#include <utility>
+
+namespace IMD {
+    size_t TextureLibrary::load(const std::string& path, std::string* error) {
+        for (size_t i = 0; i < __paths.size(); ++i)
+            if (__paths[i] == path)
+                return i;
+
+        Texture texture;
+        if (!texture.load(path, error))
+            return INVALID_INDEX;
+        return add(std::move(texture), path);
+    }
+
+    size_t TextureLibrary::add(Texture texture, const std::string& source) {
+        if (!source.empty()) {
+            for (size_t i = 0; i < __paths.size(); ++i)
+                if (__paths[i] == source)
+                    return i;
+        }
+        __textures.push_back(std::move(texture));
+        __paths.push_back(source);
+        return __textures.size() - 1;
+    }
+
+    const Texture* TextureLibrary::get(size_t handle) const noexcept {
+        return handle < __textures.size() ? &__textures[handle] : nullptr;
+    }
+
+    Texture* TextureLibrary::get(size_t handle) noexcept {
+        return handle < __textures.size() ? &__textures[handle] : nullptr;
+    }
+
+    bool TextureLibrary::loadMaterialTextures(
+        std::vector<Material>& materials,
+        std::string* error
+    ) {
+        bool success = true;
+        for (Material& m : materials) {
+            TextureSlot* slots[] = {
+                &m.baseColorMap, &m.ambientMap, &m.specularMap,
+                &m.roughnessMap, &m.metallicMap, &m.normalMap,
+                &m.heightMap, &m.aoMap, &m.emissionMap, &m.opacityMap
+            };
+
+            for (TextureSlot* slot : slots) {
+                if (slot->path.empty())
+                    continue;
+                size_t handle = load(slot->path, error);
+                if (handle == INVALID_INDEX) {
+                    slot->texture = INVALID_INDEX;
+                    success = false;
+                } else {
+                    slot->texture = handle;
+                }
+            }
+        }
+        return success;
+    }
+}
+
+
+==================================================
+FILE: C:\Users\Amethyst\Desktop\Cornish Room\src\texture\texture_sampler.cpp
+EXTENSION: .cpp
+==================================================
+#include "texture/texture_sampler.h"
+
+#include <cmath>
+#include <algorithm>
+
+namespace IMD {
+    float TextureSampler::address(float value, TextureAddressMode mode) noexcept {
+        if (mode == TextureAddressMode::Clamp)
+            return std::max(0.f, std::min(1.f, value));
+
+        if (mode == TextureAddressMode::Repeat) {
+            value -= std::floor(value);
+            return value;
+        }
+
+        float t = std::fmod(value, 2.f);
+        if (t < 0.f) t += 2.f;
+        return t <= 1.f ? t : 2.f - t;
+    }
+
+    int TextureSampler::addressIndex(int value, int size, TextureAddressMode mode) noexcept {
+        if (size <= 1) return 0;
+        if (mode == TextureAddressMode::Clamp)
+            return std::max(0, std::min(size - 1, value));
+        if (mode == TextureAddressMode::Repeat) {
+            int r = value % size;
+            return r < 0 ? r + size : r;
+        }
+        const int period = size * 2;
+        int r = value % period;
+        if (r < 0) r += period;
+        return r < size ? r : period - 1 - r;
+    }
+
+    Vec4 TextureSampler::toFloat(const ColorRGBA8& c) noexcept {
+        constexpr float inv = 1.f / 255.f;
+        return Vec4(c.r * inv, c.g * inv, c.b * inv, c.a * inv);
+    }
+
+    Vec4 TextureSampler::sample(const Texture& texture, const Vec2& uv) const {
+        if (texture.empty())
+            return Vec4(1.f, 1.f, 1.f, 1.f);
+
+        const float u = address(uv.x, __addressU);
+        const float v = address(uv.y, __addressV);
+
+        const int w = static_cast<int>(texture.width());
+        const int h = static_cast<int>(texture.height());
+
+        if (__filter == TextureFilter::Nearest) {
+            int x = static_cast<int>(std::floor(u * w));
+            int y = static_cast<int>(std::floor((1.f - v) * h));
+            x = addressIndex(x, w, __addressU);
+            y = addressIndex(y, h, __addressV);
+            return toFloat(texture.pixel(static_cast<size_t>(x), static_cast<size_t>(y)));
+        }
+
+        const float fx = u * static_cast<float>(w) - 0.5f;
+        const float fy = (1.f - v) * static_cast<float>(h) - 0.5f;
+
+        const int x0 = static_cast<int>(std::floor(fx));
+        const int y0 = static_cast<int>(std::floor(fy));
+        const float tx = fx - std::floor(fx);
+        const float ty = fy - std::floor(fy);
+
+        auto get = [&](int x, int y) {
+            x = addressIndex(x, w, __addressU);
+            y = addressIndex(y, h, __addressV);
+            return toFloat(texture.pixel(static_cast<size_t>(x), static_cast<size_t>(y)));
+        };
+
+        Vec4 a = get(x0, y0);
+        Vec4 b = get(x0 + 1, y0);
+        Vec4 c = get(x0, y0 + 1);
+        Vec4 d = get(x0 + 1, y0 + 1);
+
+        return (a * (1.f - tx) + b * tx) * (1.f - ty) +
+               (c * (1.f - tx) + d * tx) * ty;
+    }
+}
+
+

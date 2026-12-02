@@ -1,0 +1,18 @@
+# ninja log v7
+11	184	8171662329179790	C:/Users/Amethyst/Desktop/Cornish Room/build-debug/CMakeFiles/cmake.verify_globs	3cf99102a09be267
+843	2820	8171662337529287	CMakeFiles/CornishRoom.dir/src/trans.cpp.obj	60e9a51967d9403e
+772	3111	8171662336804504	CMakeFiles/CornishRoom.dir/src/texture/texture_sampler.cpp.obj	620720caa7ebea09
+392	3702	8171662332993111	CMakeFiles/imgui.dir/external/imgui/backends/imgui_impl_opengl3.cpp.obj	9a27787307a5c25a
+619	4018	8171662335267603	CMakeFiles/CornishRoom.dir/src/texture/texture.cpp.obj	fef4431b48472b9c
+312	4024	8171662332191015	CMakeFiles/imgui.dir/external/imgui/backends/imgui_impl_sdl3.cpp.obj	6fe81e1c3dd017cf
+662	4101	8171662335704577	CMakeFiles/CornishRoom.dir/src/texture/texture_library.cpp.obj	9b7ad2106c28c6b0
+444	4238	8171662333512455	CMakeFiles/CornishRoom.dir/src/loaders/imtl_loader.cpp.obj	e838d50bc184438
+480	4709	8171662333861677	CMakeFiles/CornishRoom.dir/src/loaders/mtl_loader.cpp.obj	54f91715b1f56c76
+228	4951	8171662331350976	CMakeFiles/imgui.dir/external/imgui/imgui_tables.cpp.obj	1835805c3150bf21
+527	5156	8171662334338410	CMakeFiles/CornishRoom.dir/src/loaders/obj_loader.cpp.obj	df3618f6d5ca3e98
+208	6742	8171662331148713	CMakeFiles/imgui.dir/external/imgui/imgui_draw.cpp.obj	3d4345ee0cc6a28e
+275	7081	8171662331828144	CMakeFiles/imgui.dir/external/imgui/imgui_widgets.cpp.obj	a51c73b7112035ed
+567	8211	8171662334743533	CMakeFiles/CornishRoom.dir/src/program.cpp.obj	c44a57553db38bc0
+188	9947	8171662330948994	CMakeFiles/imgui.dir/external/imgui/imgui.cpp.obj	7d69a3210f72c7b8
+9948	10456	8171662428544964	libimgui.a	aa05b974f31558eb
+10457	11153	8171662433634139	bin/CornishRoom.exe	2584e8175a061475

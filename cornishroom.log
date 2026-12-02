@@ -1,0 +1,2052 @@
+[19:48:46] [CornishRoom] ========================================
+[19:48:46] [CornishRoom] Cornish Room starting
+[19:48:46] [CornishRoom] SDL initialized
+[19:48:46] [CornishRoom] OpenGL context created
+[19:48:46] [CornishRoom] OpenGL version: 3.3.0 Core Profile Context 25.10.30.14.251216
+[19:48:46] [CornishRoom] Dear ImGui initialized
+[19:48:46] [CornishRoom] Engine objects initialized
+[19:48:46] [CornishRoom] Initial scene vertices: 0
+[19:48:46] [CornishRoom] Initial scene triangles: 0
+[19:48:46] [CornishRoom] Viewport texture created
+[19:48:46] [CornishRoom] Texture ID: 1
+[19:48:46] [CornishRoom] Entering main loop
+[19:48:46] [CornishRoom] ----------------------------------------
+[19:48:46] [CornishRoom] FRAME 1
+[19:48:46] [CornishRoom] Scene: 0 vertices, 0 triangles
+[19:48:46] [CornishRoom] Camera position: (0, 0, 5)
+[19:48:46] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:48:46] [CornishRoom] Projection: Perspective
+[19:48:46] [CornishRoom] Lighting model: Blinn-Phong
+[19:48:46] [CornishRoom] FOV: 60.000000, near: 0.100000, far: 100.000000
+[19:48:46] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:48:46] [CornishRoom] Render time: 8.808200 ms
+[19:48:46] [CornishRoom] Model matrix:
+[19:48:46] [CornishRoom]   [1, 0, 0, 0]
+[19:48:46] [CornishRoom]   [0, 1, 0, 0]
+[19:48:46] [CornishRoom]   [0, 0, 1, 0]
+[19:48:46] [CornishRoom]   [0, 0, 0, 1]
+[19:48:46] [CornishRoom] View matrix:
+[19:48:46] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:48:46] [CornishRoom]   [0, 1, -0, 0]
+[19:48:46] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:48:46] [CornishRoom]   [2.18557e-07, -0, -5, 1]
+[19:48:46] [CornishRoom] Projection matrix:
+[19:48:46] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:48:46] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:48:46] [CornishRoom]   [0, 0, -1.002, -1]
+[19:48:46] [CornishRoom]   [0, 0, -0.2002, 0]
+[19:48:46] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:48:46] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:48:47] [CornishRoom] ========================================
+[19:48:47] [CornishRoom] OBJ loading started
+[19:48:47] [CornishRoom] Path: assets/models/cube.obj
+[19:48:47] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:48:47] [CornishRoom] File size: 756 bytes
+[19:48:47] [CornishRoom] Calling Scene::loadFile()
+[19:48:47] [CornishRoom] Loaded vertices: 24
+[19:48:47] [CornishRoom] Loaded triangles: 12
+[19:48:47] [CornishRoom] Loaded normals: 6
+[19:48:47] [CornishRoom] Camera focus started
+[19:48:47] [CornishRoom] Camera focus completed
+[19:48:47] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:48:47] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:48:47] [CornishRoom] Object center: (0, 0, 0)
+[19:48:47] [CornishRoom] Object radius: 1.732051
+[19:48:47] [CornishRoom] Camera distance: 3.983717
+[19:48:47] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:48:47] [CornishRoom] Invalid vertices during focus: 0
+[19:48:47] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:48:47] [CornishRoom] Scene replaced successfully
+[19:48:47] [CornishRoom] OBJ loading finished
+[19:48:52] [CornishRoom] ----------------------------------------
+[19:48:52] [CornishRoom] FRAME 60
+[19:48:52] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:48:52] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:48:52] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:48:52] [CornishRoom] Projection: Perspective
+[19:48:52] [CornishRoom] Lighting model: Blinn-Phong
+[19:48:52] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:48:52] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:48:52] [CornishRoom] Render time: 76.788800 ms
+[19:48:52] [CornishRoom] Model matrix:
+[19:48:52] [CornishRoom]   [1, 0, 0, 0]
+[19:48:52] [CornishRoom]   [0, 0.913545, 0.406737, 0]
+[19:48:52] [CornishRoom]   [0, -0.406737, 0.913545, 0]
+[19:48:52] [CornishRoom]   [0, 0, 0, 1]
+[19:48:52] [CornishRoom] View matrix:
+[19:48:52] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:48:52] [CornishRoom]   [0, 1, -0, 0]
+[19:48:52] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:48:52] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:48:52] [CornishRoom] Projection matrix:
+[19:48:52] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:48:52] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:48:52] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:48:52] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:48:52] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:48:52] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:48:58] [CornishRoom] ----------------------------------------
+[19:48:58] [CornishRoom] FRAME 120
+[19:48:58] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:48:58] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:48:58] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:48:58] [CornishRoom] Projection: Perspective
+[19:48:58] [CornishRoom] Lighting model: Blinn-Phong
+[19:48:58] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:48:58] [CornishRoom] Render mode: 0, depth test: ON, backface culling: OFF
+[19:48:58] [CornishRoom] Render time: 14.902700 ms
+[19:48:58] [CornishRoom] Model matrix:
+[19:48:58] [CornishRoom]   [1, 0, 0, 0]
+[19:48:58] [CornishRoom]   [0, 0.559193, 0.829038, 0]
+[19:48:58] [CornishRoom]   [0, -0.829038, 0.559193, 0]
+[19:48:58] [CornishRoom]   [0, 0, 0, 1]
+[19:48:58] [CornishRoom] View matrix:
+[19:48:58] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:48:58] [CornishRoom]   [0, 1, -0, 0]
+[19:48:58] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:48:58] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:48:58] [CornishRoom] Projection matrix:
+[19:48:58] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:48:58] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:48:58] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:48:58] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:48:58] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:48:58] [CornishRoom] Pixel conversion completed; non-dark pixels: 4939
+[19:49:06] [CornishRoom] ----------------------------------------
+[19:49:06] [CornishRoom] FRAME 180
+[19:49:06] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:06] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:06] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:06] [CornishRoom] Projection: Perspective
+[19:49:06] [CornishRoom] Lighting model: Lambert
+[19:49:06] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:06] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:06] [CornishRoom] Render time: 61.622500 ms
+[19:49:06] [CornishRoom] Model matrix:
+[19:49:06] [CornishRoom]   [1, 0, 0, 0]
+[19:49:06] [CornishRoom]   [0, 0.559193, 0.829038, 0]
+[19:49:06] [CornishRoom]   [0, -0.829038, 0.559193, 0]
+[19:49:06] [CornishRoom]   [0, 0, 0, 1]
+[19:49:06] [CornishRoom] View matrix:
+[19:49:06] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:06] [CornishRoom]   [0, 1, -0, 0]
+[19:49:06] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:06] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:06] [CornishRoom] Projection matrix:
+[19:49:06] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:06] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:06] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:06] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:06] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:06] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:14] [CornishRoom] ----------------------------------------
+[19:49:14] [CornishRoom] FRAME 240
+[19:49:14] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:14] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:14] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:14] [CornishRoom] Projection: Perspective
+[19:49:14] [CornishRoom] Lighting model: Lambert
+[19:49:14] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:14] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:14] [CornishRoom] Render time: 62.360500 ms
+[19:49:14] [CornishRoom] Model matrix:
+[19:49:14] [CornishRoom]   [1, 0, 0, 0]
+[19:49:14] [CornishRoom]   [0, 0.559193, 0.829038, 0]
+[19:49:14] [CornishRoom]   [0, -0.829038, 0.559193, 0]
+[19:49:14] [CornishRoom]   [0, 0, 0, 1]
+[19:49:14] [CornishRoom] View matrix:
+[19:49:14] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:14] [CornishRoom]   [0, 1, -0, 0]
+[19:49:14] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:14] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:14] [CornishRoom] Projection matrix:
+[19:49:14] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:14] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:14] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:14] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:14] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:14] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:24] [CornishRoom] ----------------------------------------
+[19:49:24] [CornishRoom] FRAME 300
+[19:49:24] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:24] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:24] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:24] [CornishRoom] Projection: Perspective
+[19:49:24] [CornishRoom] Lighting model: Lambert
+[19:49:24] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:24] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:24] [CornishRoom] Render time: 85.028300 ms
+[19:49:24] [CornishRoom] Model matrix:
+[19:49:24] [CornishRoom]   [1, 0, 0, 0]
+[19:49:24] [CornishRoom]   [0, 0.559193, 0.829038, 0]
+[19:49:24] [CornishRoom]   [0, -0.829038, 0.559193, 0]
+[19:49:24] [CornishRoom]   [0, 0, 0, 1]
+[19:49:24] [CornishRoom] View matrix:
+[19:49:24] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:24] [CornishRoom]   [0, 1, -0, 0]
+[19:49:24] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:24] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:24] [CornishRoom] Projection matrix:
+[19:49:24] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:24] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:24] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:24] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:24] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:24] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:31] [CornishRoom] ========================================
+[19:49:31] [CornishRoom] OBJ loading started
+[19:49:31] [CornishRoom] Path: assets/models/cubeMaterial.obj
+[19:49:31] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cubeMaterial.obj
+[19:49:31] [CornishRoom] File size: 820 bytes
+[19:49:31] [CornishRoom] Calling Scene::loadFile()
+[19:49:31] [CornishRoom] Loaded vertices: 24
+[19:49:31] [CornishRoom] Loaded triangles: 12
+[19:49:31] [CornishRoom] Loaded normals: 6
+[19:49:31] [CornishRoom] Camera focus started
+[19:49:31] [CornishRoom] Camera focus completed
+[19:49:31] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:49:31] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:49:31] [CornishRoom] Object center: (0, 0, 0)
+[19:49:31] [CornishRoom] Object radius: 1.732051
+[19:49:31] [CornishRoom] Camera distance: 3.983717
+[19:49:31] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:31] [CornishRoom] Invalid vertices during focus: 0
+[19:49:31] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:49:31] [CornishRoom] Scene replaced successfully
+[19:49:31] [CornishRoom] OBJ loading finished
+[19:49:32] [CornishRoom] ----------------------------------------
+[19:49:32] [CornishRoom] FRAME 360
+[19:49:32] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:32] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:32] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:32] [CornishRoom] Projection: Perspective
+[19:49:32] [CornishRoom] Lighting model: Lambert
+[19:49:32] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:32] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:32] [CornishRoom] Render time: 21.564200 ms
+[19:49:32] [CornishRoom] Model matrix:
+[19:49:32] [CornishRoom]   [1, 0, 0, 0]
+[19:49:32] [CornishRoom]   [0, 1, 0, 0]
+[19:49:32] [CornishRoom]   [0, 0, 1, 0]
+[19:49:32] [CornishRoom]   [0, 0, 0, 1]
+[19:49:32] [CornishRoom] View matrix:
+[19:49:32] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:32] [CornishRoom]   [0, 1, -0, 0]
+[19:49:32] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:32] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:32] [CornishRoom] Projection matrix:
+[19:49:32] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:32] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:32] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:32] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:32] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:32] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:37] [CornishRoom] ----------------------------------------
+[19:49:37] [CornishRoom] FRAME 420
+[19:49:37] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:37] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:37] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:37] [CornishRoom] Projection: Perspective
+[19:49:37] [CornishRoom] Lighting model: Phong
+[19:49:37] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:37] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:37] [CornishRoom] Render time: 25.617200 ms
+[19:49:37] [CornishRoom] Model matrix:
+[19:49:37] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:49:37] [CornishRoom]   [0, 1, 0, 0]
+[19:49:37] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:49:37] [CornishRoom]   [0, 0, 0, 1]
+[19:49:37] [CornishRoom] View matrix:
+[19:49:37] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:37] [CornishRoom]   [0, 1, -0, 0]
+[19:49:37] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:37] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:37] [CornishRoom] Projection matrix:
+[19:49:37] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:37] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:37] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:37] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:38] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:38] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:44] [CornishRoom] ----------------------------------------
+[19:49:44] [CornishRoom] FRAME 480
+[19:49:44] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:44] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:44] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:44] [CornishRoom] Projection: Perspective
+[19:49:44] [CornishRoom] Lighting model: Phong
+[19:49:44] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:44] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:44] [CornishRoom] Render time: 25.687400 ms
+[19:49:44] [CornishRoom] Model matrix:
+[19:49:44] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:49:44] [CornishRoom]   [0, 1, 0, 0]
+[19:49:44] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:49:44] [CornishRoom]   [0, 0, 0, 1]
+[19:49:44] [CornishRoom] View matrix:
+[19:49:44] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:44] [CornishRoom]   [0, 1, -0, 0]
+[19:49:44] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:44] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:44] [CornishRoom] Projection matrix:
+[19:49:44] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:44] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:44] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:44] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:44] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:44] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:50] [CornishRoom] ----------------------------------------
+[19:49:50] [CornishRoom] FRAME 540
+[19:49:50] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:50] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:50] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:50] [CornishRoom] Projection: Perspective
+[19:49:50] [CornishRoom] Lighting model: Phong
+[19:49:50] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:50] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:50] [CornishRoom] Render time: 30.807500 ms
+[19:49:50] [CornishRoom] Model matrix:
+[19:49:50] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:49:50] [CornishRoom]   [0, 1, 0, 0]
+[19:49:50] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:49:50] [CornishRoom]   [0, 0, 0, 1]
+[19:49:50] [CornishRoom] View matrix:
+[19:49:50] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:50] [CornishRoom]   [0, 1, -0, 0]
+[19:49:50] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:50] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:50] [CornishRoom] Projection matrix:
+[19:49:50] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:50] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:50] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:50] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:50] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:50] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:49:56] [CornishRoom] ----------------------------------------
+[19:49:56] [CornishRoom] FRAME 600
+[19:49:56] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:49:56] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:49:56] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:49:56] [CornishRoom] Projection: Perspective
+[19:49:56] [CornishRoom] Lighting model: Phong
+[19:49:56] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:49:56] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:49:56] [CornishRoom] Render time: 30.371900 ms
+[19:49:56] [CornishRoom] Model matrix:
+[19:49:56] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:49:56] [CornishRoom]   [0, 1, 0, 0]
+[19:49:56] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:49:56] [CornishRoom]   [0, 0, 0, 1]
+[19:49:56] [CornishRoom] View matrix:
+[19:49:56] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:49:56] [CornishRoom]   [0, 1, -0, 0]
+[19:49:56] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:49:56] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:49:56] [CornishRoom] Projection matrix:
+[19:49:56] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:49:56] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:49:56] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:49:56] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:49:56] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:49:56] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:03] [CornishRoom] ----------------------------------------
+[19:50:03] [CornishRoom] FRAME 660
+[19:50:03] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:03] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:03] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:03] [CornishRoom] Projection: Perspective
+[19:50:03] [CornishRoom] Lighting model: Phong
+[19:50:03] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:03] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:03] [CornishRoom] Render time: 34.084200 ms
+[19:50:03] [CornishRoom] Model matrix:
+[19:50:03] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:50:03] [CornishRoom]   [0, 1, 0, 0]
+[19:50:03] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:50:03] [CornishRoom]   [0, 0, 0, 1]
+[19:50:03] [CornishRoom] View matrix:
+[19:50:03] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:03] [CornishRoom]   [0, 1, -0, 0]
+[19:50:03] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:03] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:03] [CornishRoom] Projection matrix:
+[19:50:03] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:03] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:03] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:03] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:03] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:03] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:11] [CornishRoom] ----------------------------------------
+[19:50:11] [CornishRoom] FRAME 720
+[19:50:11] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:11] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:11] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:11] [CornishRoom] Projection: Perspective
+[19:50:11] [CornishRoom] Lighting model: Phong
+[19:50:11] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:11] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:11] [CornishRoom] Render time: 49.538000 ms
+[19:50:11] [CornishRoom] Model matrix:
+[19:50:11] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:50:11] [CornishRoom]   [0, 1, 0, 0]
+[19:50:11] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:50:11] [CornishRoom]   [0, 0, 0, 1]
+[19:50:11] [CornishRoom] View matrix:
+[19:50:11] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:11] [CornishRoom]   [0, 1, -0, 0]
+[19:50:11] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:11] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:11] [CornishRoom] Projection matrix:
+[19:50:11] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:11] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:11] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:11] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:11] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:11] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:18] [CornishRoom] ----------------------------------------
+[19:50:18] [CornishRoom] FRAME 780
+[19:50:18] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:18] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:18] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:18] [CornishRoom] Projection: Perspective
+[19:50:18] [CornishRoom] Lighting model: Phong
+[19:50:18] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:18] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:18] [CornishRoom] Render time: 47.454200 ms
+[19:50:18] [CornishRoom] Model matrix:
+[19:50:18] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:50:18] [CornishRoom]   [0, 1, 0, 0]
+[19:50:18] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:50:18] [CornishRoom]   [0, 0, 0, 1]
+[19:50:18] [CornishRoom] View matrix:
+[19:50:18] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:18] [CornishRoom]   [0, 1, -0, 0]
+[19:50:18] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:18] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:18] [CornishRoom] Projection matrix:
+[19:50:18] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:18] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:18] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:18] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:19] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:19] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:25] [CornishRoom] ----------------------------------------
+[19:50:25] [CornishRoom] FRAME 840
+[19:50:25] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:25] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:25] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:25] [CornishRoom] Projection: Perspective
+[19:50:25] [CornishRoom] Lighting model: Phong
+[19:50:25] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:25] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:25] [CornishRoom] Render time: 26.261100 ms
+[19:50:25] [CornishRoom] Model matrix:
+[19:50:25] [CornishRoom]   [0.601815, 0, -0.798636, 0]
+[19:50:25] [CornishRoom]   [0, 1, 0, 0]
+[19:50:25] [CornishRoom]   [0.798636, 0, 0.601815, 0]
+[19:50:25] [CornishRoom]   [0, 0, 0, 1]
+[19:50:25] [CornishRoom] View matrix:
+[19:50:25] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:25] [CornishRoom]   [0, 1, -0, 0]
+[19:50:25] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:25] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:25] [CornishRoom] Projection matrix:
+[19:50:25] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:25] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:25] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:25] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:25] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:25] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:29] [CornishRoom] ========================================
+[19:50:29] [CornishRoom] OBJ loading started
+[19:50:29] [CornishRoom] Path: assets/models/cube.obj
+[19:50:29] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:50:29] [CornishRoom] File size: 756 bytes
+[19:50:29] [CornishRoom] Calling Scene::loadFile()
+[19:50:29] [CornishRoom] Loaded vertices: 24
+[19:50:29] [CornishRoom] Loaded triangles: 12
+[19:50:29] [CornishRoom] Loaded normals: 6
+[19:50:29] [CornishRoom] Camera focus started
+[19:50:29] [CornishRoom] Camera focus completed
+[19:50:29] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:50:29] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:50:29] [CornishRoom] Object center: (0, 0, 0)
+[19:50:29] [CornishRoom] Object radius: 1.732051
+[19:50:29] [CornishRoom] Camera distance: 3.983717
+[19:50:29] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:29] [CornishRoom] Invalid vertices during focus: 0
+[19:50:29] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:50:29] [CornishRoom] Scene replaced successfully
+[19:50:29] [CornishRoom] OBJ loading finished
+[19:50:31] [CornishRoom] ----------------------------------------
+[19:50:31] [CornishRoom] FRAME 900
+[19:50:31] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:31] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:31] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:31] [CornishRoom] Projection: Perspective
+[19:50:31] [CornishRoom] Lighting model: Phong
+[19:50:31] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:31] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:31] [CornishRoom] Render time: 24.741900 ms
+[19:50:31] [CornishRoom] Model matrix:
+[19:50:31] [CornishRoom]   [1, 0, 0, 0]
+[19:50:31] [CornishRoom]   [0, 1, 0, 0]
+[19:50:31] [CornishRoom]   [0, 0, 1, 0]
+[19:50:31] [CornishRoom]   [0, 0, 0, 1]
+[19:50:31] [CornishRoom] View matrix:
+[19:50:31] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:31] [CornishRoom]   [0, 1, -0, 0]
+[19:50:31] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:31] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:31] [CornishRoom] Projection matrix:
+[19:50:31] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:31] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:31] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:31] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:31] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:31] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:35] [CornishRoom] ========================================
+[19:50:35] [CornishRoom] OBJ loading started
+[19:50:35] [CornishRoom] Path: assets/models/cube.obj
+[19:50:35] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:50:35] [CornishRoom] File size: 756 bytes
+[19:50:35] [CornishRoom] Calling Scene::loadFile()
+[19:50:35] [CornishRoom] Loaded vertices: 24
+[19:50:35] [CornishRoom] Loaded triangles: 12
+[19:50:35] [CornishRoom] Loaded normals: 6
+[19:50:35] [CornishRoom] Camera focus started
+[19:50:35] [CornishRoom] Camera focus completed
+[19:50:35] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:50:35] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:50:35] [CornishRoom] Object center: (0, 0, 0)
+[19:50:35] [CornishRoom] Object radius: 1.732051
+[19:50:35] [CornishRoom] Camera distance: 3.983717
+[19:50:35] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:35] [CornishRoom] Invalid vertices during focus: 0
+[19:50:35] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:50:35] [CornishRoom] Scene replaced successfully
+[19:50:35] [CornishRoom] OBJ loading finished
+[19:50:36] [CornishRoom] ----------------------------------------
+[19:50:36] [CornishRoom] FRAME 960
+[19:50:36] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:36] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:36] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:36] [CornishRoom] Projection: Perspective
+[19:50:36] [CornishRoom] Lighting model: Phong
+[19:50:36] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:36] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:36] [CornishRoom] Render time: 36.875200 ms
+[19:50:36] [CornishRoom] Model matrix:
+[19:50:36] [CornishRoom]   [1, 0, 0, 0]
+[19:50:36] [CornishRoom]   [0, 1, 0, 0]
+[19:50:36] [CornishRoom]   [0, 0, 1, 0]
+[19:50:36] [CornishRoom]   [0, 0, 0, 1]
+[19:50:36] [CornishRoom] View matrix:
+[19:50:36] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:36] [CornishRoom]   [0, 1, -0, 0]
+[19:50:36] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:36] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:36] [CornishRoom] Projection matrix:
+[19:50:36] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:36] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:36] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:36] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:36] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:36] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:43] [CornishRoom] ----------------------------------------
+[19:50:43] [CornishRoom] FRAME 1020
+[19:50:43] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:43] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:43] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:43] [CornishRoom] Projection: Perspective
+[19:50:43] [CornishRoom] Lighting model: Phong
+[19:50:43] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:43] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:43] [CornishRoom] Render time: 47.121300 ms
+[19:50:43] [CornishRoom] Model matrix:
+[19:50:43] [CornishRoom]   [1, 0, 0, 0]
+[19:50:43] [CornishRoom]   [0, 1, 0, 0]
+[19:50:43] [CornishRoom]   [0, 0, 1, 0]
+[19:50:43] [CornishRoom]   [0, 0, 0, 1]
+[19:50:43] [CornishRoom] View matrix:
+[19:50:43] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:43] [CornishRoom]   [0, 1, -0, 0]
+[19:50:43] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:43] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:43] [CornishRoom] Projection matrix:
+[19:50:43] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:43] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:43] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:43] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:43] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:43] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:50] [CornishRoom] ----------------------------------------
+[19:50:50] [CornishRoom] FRAME 1080
+[19:50:50] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:50] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:50] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:50] [CornishRoom] Projection: Perspective
+[19:50:50] [CornishRoom] Lighting model: Phong
+[19:50:50] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:50] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:50] [CornishRoom] Render time: 20.951700 ms
+[19:50:50] [CornishRoom] Model matrix:
+[19:50:50] [CornishRoom]   [1, 0, 0, 0]
+[19:50:50] [CornishRoom]   [0, 1, 0, 0]
+[19:50:50] [CornishRoom]   [0, 0, 1, 0]
+[19:50:50] [CornishRoom]   [0, 0, 0, 1]
+[19:50:50] [CornishRoom] View matrix:
+[19:50:50] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:50] [CornishRoom]   [0, 1, -0, 0]
+[19:50:50] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:50] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:50] [CornishRoom] Projection matrix:
+[19:50:50] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:50] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:50] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:50] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:50] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:50] [CornishRoom] Pixel conversion completed; non-dark pixels: 0
+[19:50:51] [CornishRoom] ========================================
+[19:50:51] [CornishRoom] OBJ loading started
+[19:50:51] [CornishRoom] Path: assets/models/cube.obj
+[19:50:51] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:50:51] [CornishRoom] File size: 756 bytes
+[19:50:51] [CornishRoom] Calling Scene::loadFile()
+[19:50:51] [CornishRoom] Loaded vertices: 24
+[19:50:51] [CornishRoom] Loaded triangles: 12
+[19:50:51] [CornishRoom] Loaded normals: 6
+[19:50:51] [CornishRoom] Camera focus started
+[19:50:51] [CornishRoom] Camera focus completed
+[19:50:51] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:50:51] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:50:51] [CornishRoom] Object center: (0, 0, 0)
+[19:50:51] [CornishRoom] Object radius: 1.732051
+[19:50:51] [CornishRoom] Camera distance: 3.983717
+[19:50:51] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:51] [CornishRoom] Invalid vertices during focus: 0
+[19:50:51] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:50:51] [CornishRoom] Scene replaced successfully
+[19:50:51] [CornishRoom] OBJ loading finished
+[19:50:56] [CornishRoom] ----------------------------------------
+[19:50:56] [CornishRoom] FRAME 1140
+[19:50:56] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:50:56] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:50:56] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:50:56] [CornishRoom] Projection: Perspective
+[19:50:56] [CornishRoom] Lighting model: Phong
+[19:50:56] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:50:56] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:50:56] [CornishRoom] Render time: 34.372000 ms
+[19:50:56] [CornishRoom] Model matrix:
+[19:50:56] [CornishRoom]   [0.743145, 0, 0.669131, 0]
+[19:50:56] [CornishRoom]   [-0.5962, 0.453991, 0.662147, 0]
+[19:50:56] [CornishRoom]   [-0.303779, -0.891007, 0.337381, 0]
+[19:50:56] [CornishRoom]   [0, 0, 0, 1]
+[19:50:56] [CornishRoom] View matrix:
+[19:50:56] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:50:56] [CornishRoom]   [0, 1, -0, 0]
+[19:50:56] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:50:56] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:50:56] [CornishRoom] Projection matrix:
+[19:50:56] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:50:56] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:50:56] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:50:56] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:50:56] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:50:56] [CornishRoom] Pixel conversion completed; non-dark pixels: 168023
+[19:51:00] [CornishRoom] ========================================
+[19:51:00] [CornishRoom] OBJ loading started
+[19:51:00] [CornishRoom] Path: assets/models/cube.obj
+[19:51:00] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:51:00] [CornishRoom] File size: 756 bytes
+[19:51:00] [CornishRoom] Calling Scene::loadFile()
+[19:51:00] [CornishRoom] Loaded vertices: 24
+[19:51:00] [CornishRoom] Loaded triangles: 12
+[19:51:00] [CornishRoom] Loaded normals: 6
+[19:51:00] [CornishRoom] Camera focus started
+[19:51:00] [CornishRoom] Camera focus completed
+[19:51:00] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:51:00] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:51:00] [CornishRoom] Object center: (0, 0, 0)
+[19:51:00] [CornishRoom] Object radius: 1.732051
+[19:51:00] [CornishRoom] Camera distance: 3.983717
+[19:51:00] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:00] [CornishRoom] Invalid vertices during focus: 0
+[19:51:00] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:51:00] [CornishRoom] Scene replaced successfully
+[19:51:00] [CornishRoom] OBJ loading finished
+[19:51:01] [CornishRoom] ----------------------------------------
+[19:51:01] [CornishRoom] FRAME 1200
+[19:51:01] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:01] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:01] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:01] [CornishRoom] Projection: Perspective
+[19:51:01] [CornishRoom] Lighting model: Lambert
+[19:51:01] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:01] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:01] [CornishRoom] Render time: 19.108600 ms
+[19:51:01] [CornishRoom] Model matrix:
+[19:51:01] [CornishRoom]   [1, 0, 0, 0]
+[19:51:01] [CornishRoom]   [0, 1, 0, 0]
+[19:51:01] [CornishRoom]   [0, 0, 1, 0]
+[19:51:01] [CornishRoom]   [0, 0, 0, 1]
+[19:51:01] [CornishRoom] View matrix:
+[19:51:01] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:01] [CornishRoom]   [0, 1, -0, 0]
+[19:51:01] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:01] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:01] [CornishRoom] Projection matrix:
+[19:51:01] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:01] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:01] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:01] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:01] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:01] [CornishRoom] Pixel conversion completed; non-dark pixels: 174724
+[19:51:07] [CornishRoom] ----------------------------------------
+[19:51:07] [CornishRoom] FRAME 1260
+[19:51:07] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:07] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:07] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:07] [CornishRoom] Projection: Perspective
+[19:51:07] [CornishRoom] Lighting model: Lambert
+[19:51:07] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:07] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:07] [CornishRoom] Render time: 33.297500 ms
+[19:51:07] [CornishRoom] Model matrix:
+[19:51:07] [CornishRoom]   [0.48481, 0, 0.87462, 0]
+[19:51:07] [CornishRoom]   [-0.649969, 0.669131, 0.360284, 0]
+[19:51:07] [CornishRoom]   [-0.585235, -0.743145, 0.324401, 0]
+[19:51:07] [CornishRoom]   [0, 0, 0, 1]
+[19:51:07] [CornishRoom] View matrix:
+[19:51:07] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:07] [CornishRoom]   [0, 1, -0, 0]
+[19:51:07] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:07] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:07] [CornishRoom] Projection matrix:
+[19:51:07] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:07] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:07] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:07] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:07] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:07] [CornishRoom] Pixel conversion completed; non-dark pixels: 162162
+[19:51:12] [CornishRoom] ----------------------------------------
+[19:51:12] [CornishRoom] FRAME 1320
+[19:51:12] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:12] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:12] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:12] [CornishRoom] Projection: Perspective
+[19:51:12] [CornishRoom] Lighting model: Lambert
+[19:51:12] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:12] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:12] [CornishRoom] Render time: 20.940400 ms
+[19:51:12] [CornishRoom] Model matrix:
+[19:51:12] [CornishRoom]   [0.48481, 0, 0.87462, 0]
+[19:51:12] [CornishRoom]   [-0.649969, 0.669131, 0.360284, 0]
+[19:51:12] [CornishRoom]   [-0.585235, -0.743145, 0.324401, 0]
+[19:51:12] [CornishRoom]   [0, 0, 0, 1]
+[19:51:12] [CornishRoom] View matrix:
+[19:51:12] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:12] [CornishRoom]   [0, 1, -0, 0]
+[19:51:12] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:12] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:12] [CornishRoom] Projection matrix:
+[19:51:12] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:12] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:12] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:12] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:12] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:12] [CornishRoom] Pixel conversion completed; non-dark pixels: 162162
+[19:51:15] [CornishRoom] ========================================
+[19:51:15] [CornishRoom] OBJ loading started
+[19:51:15] [CornishRoom] Path: assets/models/cube.obj
+[19:51:15] [CornishRoom] Absolute path: C:\Users\Amethyst\Desktop\Cornish Room\assets\models\cube.obj
+[19:51:15] [CornishRoom] File size: 756 bytes
+[19:51:15] [CornishRoom] Calling Scene::loadFile()
+[19:51:15] [CornishRoom] Loaded vertices: 24
+[19:51:15] [CornishRoom] Loaded triangles: 12
+[19:51:15] [CornishRoom] Loaded normals: 6
+[19:51:15] [CornishRoom] Camera focus started
+[19:51:15] [CornishRoom] Camera focus completed
+[19:51:15] [CornishRoom] Bounding box min: (-1, -1, -1)
+[19:51:15] [CornishRoom] Bounding box max: (1, 1, 1)
+[19:51:15] [CornishRoom] Object center: (0, 0, 0)
+[19:51:15] [CornishRoom] Object radius: 1.732051
+[19:51:15] [CornishRoom] Camera distance: 3.983717
+[19:51:15] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:15] [CornishRoom] Invalid vertices during focus: 0
+[19:51:15] [CornishRoom] Near plane: 1.905256, far plane: 100.000000
+[19:51:15] [CornishRoom] Scene replaced successfully
+[19:51:15] [CornishRoom] OBJ loading finished
+[19:51:18] [CornishRoom] ----------------------------------------
+[19:51:18] [CornishRoom] FRAME 1380
+[19:51:18] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:18] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:18] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:18] [CornishRoom] Projection: Perspective
+[19:51:18] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:18] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:18] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:18] [CornishRoom] Render time: 19.069200 ms
+[19:51:18] [CornishRoom] Model matrix:
+[19:51:18] [CornishRoom]   [1, 0, 0, 0]
+[19:51:18] [CornishRoom]   [0, 1, 0, 0]
+[19:51:18] [CornishRoom]   [0, 0, 1, 0]
+[19:51:18] [CornishRoom]   [0, 0, 0, 1]
+[19:51:18] [CornishRoom] View matrix:
+[19:51:18] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:18] [CornishRoom]   [0, 1, -0, 0]
+[19:51:18] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:18] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:18] [CornishRoom] Projection matrix:
+[19:51:18] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:18] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:18] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:18] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:18] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:18] [CornishRoom] Pixel conversion completed; non-dark pixels: 174724
+[19:51:23] [CornishRoom] ----------------------------------------
+[19:51:23] [CornishRoom] FRAME 1440
+[19:51:23] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:23] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:23] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:23] [CornishRoom] Projection: Perspective
+[19:51:23] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:23] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:23] [CornishRoom] Render mode: 1, depth test: ON, backface culling: OFF
+[19:51:23] [CornishRoom] Render time: 16.341800 ms
+[19:51:23] [CornishRoom] Model matrix:
+[19:51:23] [CornishRoom]   [1, 0, 0, 0]
+[19:51:23] [CornishRoom]   [0, 0.809017, -0.587785, 0]
+[19:51:23] [CornishRoom]   [0, 0.587785, 0.809017, 0]
+[19:51:23] [CornishRoom]   [0, 0, 0, 1]
+[19:51:23] [CornishRoom] View matrix:
+[19:51:23] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:23] [CornishRoom]   [0, 1, -0, 0]
+[19:51:23] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:23] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:23] [CornishRoom] Projection matrix:
+[19:51:23] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:23] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:23] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:23] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:23] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:23] [CornishRoom] Pixel conversion completed; non-dark pixels: 176248
+[19:51:28] [CornishRoom] ----------------------------------------
+[19:51:28] [CornishRoom] FRAME 1500
+[19:51:28] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:28] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:28] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:28] [CornishRoom] Projection: Perspective
+[19:51:28] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:28] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:28] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:28] [CornishRoom] Render time: 27.250300 ms
+[19:51:28] [CornishRoom] Model matrix:
+[19:51:28] [CornishRoom]   [1, 0, 0, 0]
+[19:51:28] [CornishRoom]   [0, 0.694658, -0.71934, 0]
+[19:51:28] [CornishRoom]   [0, 0.71934, 0.694658, 0]
+[19:51:28] [CornishRoom]   [0, 0, 0, 1]
+[19:51:28] [CornishRoom] View matrix:
+[19:51:28] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:28] [CornishRoom]   [0, 1, -0, 0]
+[19:51:28] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:28] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:28] [CornishRoom] Projection matrix:
+[19:51:28] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:28] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:28] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:28] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:28] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:28] [CornishRoom] Pixel conversion completed; non-dark pixels: 176820
+[19:51:33] [CornishRoom] ----------------------------------------
+[19:51:33] [CornishRoom] FRAME 1560
+[19:51:33] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:33] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:33] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:33] [CornishRoom] Projection: Perspective
+[19:51:33] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:33] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:33] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:33] [CornishRoom] Render time: 24.022200 ms
+[19:51:33] [CornishRoom] Model matrix:
+[19:51:33] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:51:33] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:51:33] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:51:33] [CornishRoom]   [0, 0, 0, 1]
+[19:51:33] [CornishRoom] View matrix:
+[19:51:33] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:33] [CornishRoom]   [0, 1, -0, 0]
+[19:51:33] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:33] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:33] [CornishRoom] Projection matrix:
+[19:51:33] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:33] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:33] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:33] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:34] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:34] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:51:41] [CornishRoom] ----------------------------------------
+[19:51:41] [CornishRoom] FRAME 1620
+[19:51:41] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:41] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:41] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:41] [CornishRoom] Projection: Perspective
+[19:51:41] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:41] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:41] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:41] [CornishRoom] Render time: 41.171400 ms
+[19:51:41] [CornishRoom] Model matrix:
+[19:51:41] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:51:41] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:51:41] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:51:41] [CornishRoom]   [0, 0, 0, 1]
+[19:51:41] [CornishRoom] View matrix:
+[19:51:41] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:41] [CornishRoom]   [0, 1, -0, 0]
+[19:51:41] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:41] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:41] [CornishRoom] Projection matrix:
+[19:51:41] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:41] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:41] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:41] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:41] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:41] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:51:48] [CornishRoom] ----------------------------------------
+[19:51:48] [CornishRoom] FRAME 1680
+[19:51:48] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:48] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:48] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:48] [CornishRoom] Projection: Perspective
+[19:51:48] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:48] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:48] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:48] [CornishRoom] Render time: 49.040200 ms
+[19:51:48] [CornishRoom] Model matrix:
+[19:51:48] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:51:48] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:51:48] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:51:48] [CornishRoom]   [0, 0, 0, 1]
+[19:51:48] [CornishRoom] View matrix:
+[19:51:48] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:48] [CornishRoom]   [0, 1, -0, 0]
+[19:51:48] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:48] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:48] [CornishRoom] Projection matrix:
+[19:51:48] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:48] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:48] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:48] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:48] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:48] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:51:55] [CornishRoom] ----------------------------------------
+[19:51:55] [CornishRoom] FRAME 1740
+[19:51:55] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:51:55] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:51:55] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:51:55] [CornishRoom] Projection: Perspective
+[19:51:55] [CornishRoom] Lighting model: Blinn-Phong
+[19:51:55] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:51:55] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:51:55] [CornishRoom] Render time: 29.439100 ms
+[19:51:55] [CornishRoom] Model matrix:
+[19:51:55] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:51:55] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:51:55] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:51:55] [CornishRoom]   [0, 0, 0, 1]
+[19:51:55] [CornishRoom] View matrix:
+[19:51:55] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:51:55] [CornishRoom]   [0, 1, -0, 0]
+[19:51:55] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:51:55] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:51:55] [CornishRoom] Projection matrix:
+[19:51:55] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:51:55] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:51:55] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:51:55] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:51:56] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:51:56] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:03] [CornishRoom] ----------------------------------------
+[19:52:03] [CornishRoom] FRAME 1800
+[19:52:03] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:03] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:03] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:03] [CornishRoom] Projection: Perspective
+[19:52:03] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:03] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:03] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:03] [CornishRoom] Render time: 29.098200 ms
+[19:52:03] [CornishRoom] Model matrix:
+[19:52:03] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:03] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:03] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:03] [CornishRoom]   [0, 0, 0, 1]
+[19:52:03] [CornishRoom] View matrix:
+[19:52:03] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:03] [CornishRoom]   [0, 1, -0, 0]
+[19:52:03] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:03] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:03] [CornishRoom] Projection matrix:
+[19:52:03] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:03] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:03] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:03] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:03] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:03] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:11] [CornishRoom] ----------------------------------------
+[19:52:11] [CornishRoom] FRAME 1860
+[19:52:11] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:11] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:11] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:11] [CornishRoom] Projection: Perspective
+[19:52:11] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:11] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:11] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:11] [CornishRoom] Render time: 29.124000 ms
+[19:52:11] [CornishRoom] Model matrix:
+[19:52:11] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:11] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:11] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:11] [CornishRoom]   [0, 0, 0, 1]
+[19:52:11] [CornishRoom] View matrix:
+[19:52:11] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:11] [CornishRoom]   [0, 1, -0, 0]
+[19:52:11] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:11] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:11] [CornishRoom] Projection matrix:
+[19:52:11] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:11] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:11] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:11] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:11] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:11] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:18] [CornishRoom] ----------------------------------------
+[19:52:18] [CornishRoom] FRAME 1920
+[19:52:18] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:18] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:18] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:18] [CornishRoom] Projection: Perspective
+[19:52:18] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:18] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:18] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:18] [CornishRoom] Render time: 38.424500 ms
+[19:52:18] [CornishRoom] Model matrix:
+[19:52:18] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:18] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:18] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:18] [CornishRoom]   [0, 0, 0, 1]
+[19:52:18] [CornishRoom] View matrix:
+[19:52:18] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:18] [CornishRoom]   [0, 1, -0, 0]
+[19:52:18] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:18] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:18] [CornishRoom] Projection matrix:
+[19:52:18] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:18] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:18] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:18] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:18] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:18] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:26] [CornishRoom] ----------------------------------------
+[19:52:26] [CornishRoom] FRAME 1980
+[19:52:26] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:26] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:26] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:26] [CornishRoom] Projection: Perspective
+[19:52:26] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:26] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:26] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:26] [CornishRoom] Render time: 55.865900 ms
+[19:52:26] [CornishRoom] Model matrix:
+[19:52:26] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:26] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:26] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:26] [CornishRoom]   [0, 0, 0, 1]
+[19:52:26] [CornishRoom] View matrix:
+[19:52:26] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:26] [CornishRoom]   [0, 1, -0, 0]
+[19:52:26] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:26] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:26] [CornishRoom] Projection matrix:
+[19:52:26] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:26] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:26] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:26] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:26] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:26] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:33] [CornishRoom] ----------------------------------------
+[19:52:33] [CornishRoom] FRAME 2040
+[19:52:33] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:33] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:33] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:33] [CornishRoom] Projection: Perspective
+[19:52:33] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:33] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:33] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:33] [CornishRoom] Render time: 33.190800 ms
+[19:52:33] [CornishRoom] Model matrix:
+[19:52:33] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:33] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:33] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:33] [CornishRoom]   [0, 0, 0, 1]
+[19:52:33] [CornishRoom] View matrix:
+[19:52:33] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:33] [CornishRoom]   [0, 1, -0, 0]
+[19:52:33] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:33] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:33] [CornishRoom] Projection matrix:
+[19:52:33] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:33] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:33] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:33] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:34] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:34] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:41] [CornishRoom] ----------------------------------------
+[19:52:41] [CornishRoom] FRAME 2100
+[19:52:41] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:41] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:41] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:41] [CornishRoom] Projection: Perspective
+[19:52:41] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:41] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:41] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:41] [CornishRoom] Render time: 31.965300 ms
+[19:52:41] [CornishRoom] Model matrix:
+[19:52:41] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:41] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:41] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:41] [CornishRoom]   [0, 0, 0, 1]
+[19:52:41] [CornishRoom] View matrix:
+[19:52:41] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:41] [CornishRoom]   [0, 1, -0, 0]
+[19:52:41] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:41] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:41] [CornishRoom] Projection matrix:
+[19:52:41] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:41] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:41] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:41] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:41] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:41] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:48] [CornishRoom] ----------------------------------------
+[19:52:48] [CornishRoom] FRAME 2160
+[19:52:48] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:48] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:48] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:48] [CornishRoom] Projection: Perspective
+[19:52:48] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:48] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:48] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:48] [CornishRoom] Render time: 33.287700 ms
+[19:52:48] [CornishRoom] Model matrix:
+[19:52:48] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:48] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:48] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:48] [CornishRoom]   [0, 0, 0, 1]
+[19:52:48] [CornishRoom] View matrix:
+[19:52:48] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:48] [CornishRoom]   [0, 1, -0, 0]
+[19:52:48] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:48] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:48] [CornishRoom] Projection matrix:
+[19:52:48] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:48] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:48] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:48] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:48] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:48] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:52:56] [CornishRoom] ----------------------------------------
+[19:52:56] [CornishRoom] FRAME 2220
+[19:52:56] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:52:56] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:52:56] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:52:56] [CornishRoom] Projection: Perspective
+[19:52:56] [CornishRoom] Lighting model: Blinn-Phong
+[19:52:56] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:52:56] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:52:56] [CornishRoom] Render time: 28.721100 ms
+[19:52:56] [CornishRoom] Model matrix:
+[19:52:56] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:52:56] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:52:56] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:52:56] [CornishRoom]   [0, 0, 0, 1]
+[19:52:56] [CornishRoom] View matrix:
+[19:52:56] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:52:56] [CornishRoom]   [0, 1, -0, 0]
+[19:52:56] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:52:56] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:52:56] [CornishRoom] Projection matrix:
+[19:52:56] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:52:56] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:52:56] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:52:56] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:52:56] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:52:56] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:03] [CornishRoom] ----------------------------------------
+[19:53:03] [CornishRoom] FRAME 2280
+[19:53:03] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:03] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:03] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:03] [CornishRoom] Projection: Perspective
+[19:53:03] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:03] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:03] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:03] [CornishRoom] Render time: 30.850000 ms
+[19:53:03] [CornishRoom] Model matrix:
+[19:53:03] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:03] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:03] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:03] [CornishRoom]   [0, 0, 0, 1]
+[19:53:03] [CornishRoom] View matrix:
+[19:53:03] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:03] [CornishRoom]   [0, 1, -0, 0]
+[19:53:03] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:03] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:03] [CornishRoom] Projection matrix:
+[19:53:03] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:03] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:03] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:03] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:03] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:03] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:11] [CornishRoom] ----------------------------------------
+[19:53:11] [CornishRoom] FRAME 2340
+[19:53:11] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:11] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:11] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:11] [CornishRoom] Projection: Perspective
+[19:53:11] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:11] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:11] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:11] [CornishRoom] Render time: 30.235600 ms
+[19:53:11] [CornishRoom] Model matrix:
+[19:53:11] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:11] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:11] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:11] [CornishRoom]   [0, 0, 0, 1]
+[19:53:11] [CornishRoom] View matrix:
+[19:53:11] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:11] [CornishRoom]   [0, 1, -0, 0]
+[19:53:11] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:11] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:11] [CornishRoom] Projection matrix:
+[19:53:11] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:11] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:11] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:11] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:11] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:11] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:19] [CornishRoom] ----------------------------------------
+[19:53:19] [CornishRoom] FRAME 2400
+[19:53:19] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:19] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:19] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:19] [CornishRoom] Projection: Perspective
+[19:53:19] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:19] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:19] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:19] [CornishRoom] Render time: 31.701400 ms
+[19:53:19] [CornishRoom] Model matrix:
+[19:53:19] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:19] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:19] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:19] [CornishRoom]   [0, 0, 0, 1]
+[19:53:19] [CornishRoom] View matrix:
+[19:53:19] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:19] [CornishRoom]   [0, 1, -0, 0]
+[19:53:19] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:19] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:19] [CornishRoom] Projection matrix:
+[19:53:19] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:19] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:19] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:19] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:19] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:19] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:27] [CornishRoom] ----------------------------------------
+[19:53:27] [CornishRoom] FRAME 2460
+[19:53:27] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:27] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:27] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:27] [CornishRoom] Projection: Perspective
+[19:53:27] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:27] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:27] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:27] [CornishRoom] Render time: 45.711300 ms
+[19:53:27] [CornishRoom] Model matrix:
+[19:53:27] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:27] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:27] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:27] [CornishRoom]   [0, 0, 0, 1]
+[19:53:27] [CornishRoom] View matrix:
+[19:53:27] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:27] [CornishRoom]   [0, 1, -0, 0]
+[19:53:27] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:27] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:27] [CornishRoom] Projection matrix:
+[19:53:27] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:27] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:27] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:27] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:27] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:27] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:34] [CornishRoom] ----------------------------------------
+[19:53:34] [CornishRoom] FRAME 2520
+[19:53:34] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:34] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:34] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:34] [CornishRoom] Projection: Perspective
+[19:53:34] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:34] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:34] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:34] [CornishRoom] Render time: 35.283500 ms
+[19:53:34] [CornishRoom] Model matrix:
+[19:53:34] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:34] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:34] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:34] [CornishRoom]   [0, 0, 0, 1]
+[19:53:34] [CornishRoom] View matrix:
+[19:53:34] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:34] [CornishRoom]   [0, 1, -0, 0]
+[19:53:34] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:34] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:34] [CornishRoom] Projection matrix:
+[19:53:34] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:34] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:34] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:34] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:35] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:35] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:42] [CornishRoom] ----------------------------------------
+[19:53:42] [CornishRoom] FRAME 2580
+[19:53:42] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:42] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:42] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:42] [CornishRoom] Projection: Perspective
+[19:53:42] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:42] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:42] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:42] [CornishRoom] Render time: 32.159700 ms
+[19:53:42] [CornishRoom] Model matrix:
+[19:53:42] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:42] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:42] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:42] [CornishRoom]   [0, 0, 0, 1]
+[19:53:42] [CornishRoom] View matrix:
+[19:53:42] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:42] [CornishRoom]   [0, 1, -0, 0]
+[19:53:42] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:42] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:42] [CornishRoom] Projection matrix:
+[19:53:42] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:42] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:42] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:42] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:42] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:42] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:50] [CornishRoom] ----------------------------------------
+[19:53:50] [CornishRoom] FRAME 2640
+[19:53:50] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:50] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:50] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:50] [CornishRoom] Projection: Perspective
+[19:53:50] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:50] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:50] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:50] [CornishRoom] Render time: 33.873500 ms
+[19:53:50] [CornishRoom] Model matrix:
+[19:53:50] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:50] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:50] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:50] [CornishRoom]   [0, 0, 0, 1]
+[19:53:50] [CornishRoom] View matrix:
+[19:53:50] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:50] [CornishRoom]   [0, 1, -0, 0]
+[19:53:50] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:50] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:50] [CornishRoom] Projection matrix:
+[19:53:50] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:50] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:50] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:50] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:50] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:50] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:53:58] [CornishRoom] ----------------------------------------
+[19:53:58] [CornishRoom] FRAME 2700
+[19:53:58] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:53:58] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:53:58] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:53:58] [CornishRoom] Projection: Perspective
+[19:53:58] [CornishRoom] Lighting model: Blinn-Phong
+[19:53:58] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:53:58] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:53:58] [CornishRoom] Render time: 32.792000 ms
+[19:53:58] [CornishRoom] Model matrix:
+[19:53:58] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:53:58] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:53:58] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:53:58] [CornishRoom]   [0, 0, 0, 1]
+[19:53:58] [CornishRoom] View matrix:
+[19:53:58] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:53:58] [CornishRoom]   [0, 1, -0, 0]
+[19:53:58] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:53:58] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:53:58] [CornishRoom] Projection matrix:
+[19:53:58] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:53:58] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:53:58] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:53:58] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:53:58] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:53:58] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:06] [CornishRoom] ----------------------------------------
+[19:54:06] [CornishRoom] FRAME 2760
+[19:54:06] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:06] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:06] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:06] [CornishRoom] Projection: Perspective
+[19:54:06] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:06] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:06] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:06] [CornishRoom] Render time: 34.438900 ms
+[19:54:06] [CornishRoom] Model matrix:
+[19:54:06] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:06] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:06] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:06] [CornishRoom]   [0, 0, 0, 1]
+[19:54:06] [CornishRoom] View matrix:
+[19:54:06] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:06] [CornishRoom]   [0, 1, -0, 0]
+[19:54:06] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:06] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:06] [CornishRoom] Projection matrix:
+[19:54:06] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:06] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:06] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:06] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:06] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:06] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:14] [CornishRoom] ----------------------------------------
+[19:54:14] [CornishRoom] FRAME 2820
+[19:54:14] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:14] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:14] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:14] [CornishRoom] Projection: Perspective
+[19:54:14] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:14] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:14] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:14] [CornishRoom] Render time: 32.146400 ms
+[19:54:14] [CornishRoom] Model matrix:
+[19:54:14] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:14] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:14] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:14] [CornishRoom]   [0, 0, 0, 1]
+[19:54:14] [CornishRoom] View matrix:
+[19:54:14] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:14] [CornishRoom]   [0, 1, -0, 0]
+[19:54:14] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:14] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:14] [CornishRoom] Projection matrix:
+[19:54:14] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:14] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:14] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:14] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:14] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:14] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:22] [CornishRoom] ----------------------------------------
+[19:54:22] [CornishRoom] FRAME 2880
+[19:54:22] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:22] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:22] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:22] [CornishRoom] Projection: Perspective
+[19:54:22] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:22] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:22] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:22] [CornishRoom] Render time: 32.379000 ms
+[19:54:22] [CornishRoom] Model matrix:
+[19:54:22] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:22] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:22] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:22] [CornishRoom]   [0, 0, 0, 1]
+[19:54:22] [CornishRoom] View matrix:
+[19:54:22] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:22] [CornishRoom]   [0, 1, -0, 0]
+[19:54:22] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:22] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:22] [CornishRoom] Projection matrix:
+[19:54:22] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:22] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:22] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:22] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:22] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:22] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:29] [CornishRoom] ----------------------------------------
+[19:54:29] [CornishRoom] FRAME 2940
+[19:54:29] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:29] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:29] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:29] [CornishRoom] Projection: Perspective
+[19:54:29] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:29] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:29] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:29] [CornishRoom] Render time: 34.889100 ms
+[19:54:29] [CornishRoom] Model matrix:
+[19:54:29] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:29] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:29] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:29] [CornishRoom]   [0, 0, 0, 1]
+[19:54:29] [CornishRoom] View matrix:
+[19:54:29] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:29] [CornishRoom]   [0, 1, -0, 0]
+[19:54:29] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:29] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:29] [CornishRoom] Projection matrix:
+[19:54:29] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:29] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:29] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:29] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:29] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:29] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:38] [CornishRoom] ----------------------------------------
+[19:54:38] [CornishRoom] FRAME 3000
+[19:54:38] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:38] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:38] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:38] [CornishRoom] Projection: Perspective
+[19:54:38] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:38] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:38] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:38] [CornishRoom] Render time: 35.353300 ms
+[19:54:38] [CornishRoom] Model matrix:
+[19:54:38] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:38] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:38] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:38] [CornishRoom]   [0, 0, 0, 1]
+[19:54:38] [CornishRoom] View matrix:
+[19:54:38] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:38] [CornishRoom]   [0, 1, -0, 0]
+[19:54:38] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:38] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:38] [CornishRoom] Projection matrix:
+[19:54:38] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:38] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:38] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:38] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:38] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:38] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:46] [CornishRoom] ----------------------------------------
+[19:54:46] [CornishRoom] FRAME 3060
+[19:54:46] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:46] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:46] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:46] [CornishRoom] Projection: Perspective
+[19:54:46] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:46] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:46] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:46] [CornishRoom] Render time: 30.691100 ms
+[19:54:46] [CornishRoom] Model matrix:
+[19:54:46] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:46] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:46] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:46] [CornishRoom]   [0, 0, 0, 1]
+[19:54:46] [CornishRoom] View matrix:
+[19:54:46] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:46] [CornishRoom]   [0, 1, -0, 0]
+[19:54:46] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:46] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:46] [CornishRoom] Projection matrix:
+[19:54:46] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:46] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:46] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:46] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:46] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:46] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:54:54] [CornishRoom] ----------------------------------------
+[19:54:54] [CornishRoom] FRAME 3120
+[19:54:54] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:54:54] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:54:54] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:54:54] [CornishRoom] Projection: Perspective
+[19:54:54] [CornishRoom] Lighting model: Blinn-Phong
+[19:54:54] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:54:54] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:54:54] [CornishRoom] Render time: 33.055400 ms
+[19:54:54] [CornishRoom] Model matrix:
+[19:54:54] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:54:54] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:54:54] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:54:54] [CornishRoom]   [0, 0, 0, 1]
+[19:54:54] [CornishRoom] View matrix:
+[19:54:54] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:54:54] [CornishRoom]   [0, 1, -0, 0]
+[19:54:54] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:54:54] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:54:54] [CornishRoom] Projection matrix:
+[19:54:54] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:54:54] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:54:54] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:54:54] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:54:54] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:54:54] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:02] [CornishRoom] ----------------------------------------
+[19:55:02] [CornishRoom] FRAME 3180
+[19:55:02] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:02] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:02] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:02] [CornishRoom] Projection: Perspective
+[19:55:02] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:02] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:02] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:02] [CornishRoom] Render time: 36.060600 ms
+[19:55:02] [CornishRoom] Model matrix:
+[19:55:02] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:02] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:02] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:02] [CornishRoom]   [0, 0, 0, 1]
+[19:55:02] [CornishRoom] View matrix:
+[19:55:02] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:02] [CornishRoom]   [0, 1, -0, 0]
+[19:55:02] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:02] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:02] [CornishRoom] Projection matrix:
+[19:55:02] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:02] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:02] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:02] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:02] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:02] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:10] [CornishRoom] ----------------------------------------
+[19:55:10] [CornishRoom] FRAME 3240
+[19:55:10] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:10] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:10] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:10] [CornishRoom] Projection: Perspective
+[19:55:10] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:10] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:10] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:10] [CornishRoom] Render time: 40.305300 ms
+[19:55:10] [CornishRoom] Model matrix:
+[19:55:10] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:10] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:10] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:10] [CornishRoom]   [0, 0, 0, 1]
+[19:55:10] [CornishRoom] View matrix:
+[19:55:10] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:10] [CornishRoom]   [0, 1, -0, 0]
+[19:55:10] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:10] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:10] [CornishRoom] Projection matrix:
+[19:55:10] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:10] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:10] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:10] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:10] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:10] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:18] [CornishRoom] ----------------------------------------
+[19:55:18] [CornishRoom] FRAME 3300
+[19:55:18] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:18] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:18] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:18] [CornishRoom] Projection: Perspective
+[19:55:18] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:18] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:18] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:18] [CornishRoom] Render time: 42.590000 ms
+[19:55:18] [CornishRoom] Model matrix:
+[19:55:18] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:18] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:18] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:18] [CornishRoom]   [0, 0, 0, 1]
+[19:55:18] [CornishRoom] View matrix:
+[19:55:18] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:18] [CornishRoom]   [0, 1, -0, 0]
+[19:55:18] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:18] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:18] [CornishRoom] Projection matrix:
+[19:55:18] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:18] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:18] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:18] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:18] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:18] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:26] [CornishRoom] ----------------------------------------
+[19:55:26] [CornishRoom] FRAME 3360
+[19:55:26] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:26] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:26] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:26] [CornishRoom] Projection: Perspective
+[19:55:26] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:26] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:26] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:26] [CornishRoom] Render time: 31.128100 ms
+[19:55:26] [CornishRoom] Model matrix:
+[19:55:26] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:26] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:26] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:26] [CornishRoom]   [0, 0, 0, 1]
+[19:55:26] [CornishRoom] View matrix:
+[19:55:26] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:26] [CornishRoom]   [0, 1, -0, 0]
+[19:55:26] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:26] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:26] [CornishRoom] Projection matrix:
+[19:55:26] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:26] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:26] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:26] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:26] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:26] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:33] [CornishRoom] ----------------------------------------
+[19:55:33] [CornishRoom] FRAME 3420
+[19:55:33] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:33] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:33] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:33] [CornishRoom] Projection: Perspective
+[19:55:33] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:33] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:33] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:33] [CornishRoom] Render time: 39.553900 ms
+[19:55:33] [CornishRoom] Model matrix:
+[19:55:33] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:33] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:33] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:33] [CornishRoom]   [0, 0, 0, 1]
+[19:55:33] [CornishRoom] View matrix:
+[19:55:33] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:33] [CornishRoom]   [0, 1, -0, 0]
+[19:55:33] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:33] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:33] [CornishRoom] Projection matrix:
+[19:55:33] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:33] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:33] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:33] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:34] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:34] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:41] [CornishRoom] ----------------------------------------
+[19:55:41] [CornishRoom] FRAME 3480
+[19:55:41] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:41] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:41] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:41] [CornishRoom] Projection: Perspective
+[19:55:41] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:41] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:41] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:41] [CornishRoom] Render time: 47.759300 ms
+[19:55:41] [CornishRoom] Model matrix:
+[19:55:41] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:41] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:41] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:41] [CornishRoom]   [0, 0, 0, 1]
+[19:55:41] [CornishRoom] View matrix:
+[19:55:41] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:41] [CornishRoom]   [0, 1, -0, 0]
+[19:55:41] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:41] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:41] [CornishRoom] Projection matrix:
+[19:55:41] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:41] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:41] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:41] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:41] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:42] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:49] [CornishRoom] ----------------------------------------
+[19:55:49] [CornishRoom] FRAME 3540
+[19:55:49] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:49] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:49] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:49] [CornishRoom] Projection: Perspective
+[19:55:49] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:49] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:49] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:49] [CornishRoom] Render time: 40.161200 ms
+[19:55:49] [CornishRoom] Model matrix:
+[19:55:49] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:49] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:49] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:49] [CornishRoom]   [0, 0, 0, 1]
+[19:55:49] [CornishRoom] View matrix:
+[19:55:49] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:49] [CornishRoom]   [0, 1, -0, 0]
+[19:55:49] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:49] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:49] [CornishRoom] Projection matrix:
+[19:55:49] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:49] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:49] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:49] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:49] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:50] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:55:57] [CornishRoom] ----------------------------------------
+[19:55:57] [CornishRoom] FRAME 3600
+[19:55:57] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:55:57] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:55:57] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:55:57] [CornishRoom] Projection: Perspective
+[19:55:57] [CornishRoom] Lighting model: Blinn-Phong
+[19:55:57] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:55:57] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:55:57] [CornishRoom] Render time: 32.534300 ms
+[19:55:57] [CornishRoom] Model matrix:
+[19:55:57] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:55:57] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:55:57] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:55:57] [CornishRoom]   [0, 0, 0, 1]
+[19:55:57] [CornishRoom] View matrix:
+[19:55:57] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:55:57] [CornishRoom]   [0, 1, -0, 0]
+[19:55:57] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:55:57] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:55:57] [CornishRoom] Projection matrix:
+[19:55:57] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:55:57] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:55:57] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:55:57] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:55:57] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:55:57] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:05] [CornishRoom] ----------------------------------------
+[19:56:05] [CornishRoom] FRAME 3660
+[19:56:05] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:05] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:05] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:05] [CornishRoom] Projection: Perspective
+[19:56:05] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:05] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:05] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:05] [CornishRoom] Render time: 35.456400 ms
+[19:56:05] [CornishRoom] Model matrix:
+[19:56:05] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:05] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:05] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:05] [CornishRoom]   [0, 0, 0, 1]
+[19:56:05] [CornishRoom] View matrix:
+[19:56:05] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:05] [CornishRoom]   [0, 1, -0, 0]
+[19:56:05] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:05] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:05] [CornishRoom] Projection matrix:
+[19:56:05] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:05] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:05] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:05] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:05] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:05] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:13] [CornishRoom] ----------------------------------------
+[19:56:13] [CornishRoom] FRAME 3720
+[19:56:13] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:13] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:13] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:13] [CornishRoom] Projection: Perspective
+[19:56:13] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:13] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:13] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:13] [CornishRoom] Render time: 33.713700 ms
+[19:56:13] [CornishRoom] Model matrix:
+[19:56:13] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:13] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:13] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:13] [CornishRoom]   [0, 0, 0, 1]
+[19:56:13] [CornishRoom] View matrix:
+[19:56:13] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:13] [CornishRoom]   [0, 1, -0, 0]
+[19:56:13] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:13] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:13] [CornishRoom] Projection matrix:
+[19:56:13] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:13] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:13] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:13] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:13] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:13] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:21] [CornishRoom] ----------------------------------------
+[19:56:21] [CornishRoom] FRAME 3780
+[19:56:21] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:21] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:21] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:21] [CornishRoom] Projection: Perspective
+[19:56:21] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:21] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:21] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:21] [CornishRoom] Render time: 42.810100 ms
+[19:56:21] [CornishRoom] Model matrix:
+[19:56:21] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:21] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:21] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:21] [CornishRoom]   [0, 0, 0, 1]
+[19:56:21] [CornishRoom] View matrix:
+[19:56:21] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:21] [CornishRoom]   [0, 1, -0, 0]
+[19:56:21] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:21] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:21] [CornishRoom] Projection matrix:
+[19:56:21] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:21] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:21] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:21] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:21] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:21] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:29] [CornishRoom] ----------------------------------------
+[19:56:29] [CornishRoom] FRAME 3840
+[19:56:29] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:29] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:29] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:29] [CornishRoom] Projection: Perspective
+[19:56:29] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:29] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:29] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:29] [CornishRoom] Render time: 39.417100 ms
+[19:56:29] [CornishRoom] Model matrix:
+[19:56:29] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:29] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:29] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:29] [CornishRoom]   [0, 0, 0, 1]
+[19:56:29] [CornishRoom] View matrix:
+[19:56:29] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:29] [CornishRoom]   [0, 1, -0, 0]
+[19:56:29] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:29] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:29] [CornishRoom] Projection matrix:
+[19:56:29] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:29] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:29] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:29] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:29] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:29] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:37] [CornishRoom] ----------------------------------------
+[19:56:37] [CornishRoom] FRAME 3900
+[19:56:37] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:37] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:37] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:37] [CornishRoom] Projection: Perspective
+[19:56:37] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:37] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:37] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:37] [CornishRoom] Render time: 50.804300 ms
+[19:56:37] [CornishRoom] Model matrix:
+[19:56:37] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:37] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:37] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:37] [CornishRoom]   [0, 0, 0, 1]
+[19:56:37] [CornishRoom] View matrix:
+[19:56:37] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:37] [CornishRoom]   [0, 1, -0, 0]
+[19:56:37] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:37] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:37] [CornishRoom] Projection matrix:
+[19:56:37] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:37] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:37] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:37] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:37] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:37] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:44] [CornishRoom] ----------------------------------------
+[19:56:44] [CornishRoom] FRAME 3960
+[19:56:44] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:44] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:44] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:44] [CornishRoom] Projection: Perspective
+[19:56:44] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:44] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:44] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:44] [CornishRoom] Render time: 31.678900 ms
+[19:56:44] [CornishRoom] Model matrix:
+[19:56:44] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:44] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:44] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:44] [CornishRoom]   [0, 0, 0, 1]
+[19:56:44] [CornishRoom] View matrix:
+[19:56:44] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:44] [CornishRoom]   [0, 1, -0, 0]
+[19:56:44] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:44] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:44] [CornishRoom] Projection matrix:
+[19:56:44] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:44] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:44] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:44] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:45] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:45] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:56:53] [CornishRoom] ----------------------------------------
+[19:56:53] [CornishRoom] FRAME 4020
+[19:56:53] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:56:53] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:56:53] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:56:53] [CornishRoom] Projection: Perspective
+[19:56:53] [CornishRoom] Lighting model: Blinn-Phong
+[19:56:53] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:56:53] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:56:53] [CornishRoom] Render time: 36.135700 ms
+[19:56:53] [CornishRoom] Model matrix:
+[19:56:53] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:56:53] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:56:53] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:56:53] [CornishRoom]   [0, 0, 0, 1]
+[19:56:53] [CornishRoom] View matrix:
+[19:56:53] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:56:53] [CornishRoom]   [0, 1, -0, 0]
+[19:56:53] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:56:53] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:56:53] [CornishRoom] Projection matrix:
+[19:56:53] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:56:53] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:56:53] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:56:53] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:56:53] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:56:53] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:57:01] [CornishRoom] ----------------------------------------
+[19:57:01] [CornishRoom] FRAME 4080
+[19:57:01] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:57:01] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:57:01] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:57:01] [CornishRoom] Projection: Perspective
+[19:57:01] [CornishRoom] Lighting model: Blinn-Phong
+[19:57:01] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:57:01] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:57:01] [CornishRoom] Render time: 39.881600 ms
+[19:57:01] [CornishRoom] Model matrix:
+[19:57:01] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:57:01] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:57:01] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:57:01] [CornishRoom]   [0, 0, 0, 1]
+[19:57:01] [CornishRoom] View matrix:
+[19:57:01] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:57:01] [CornishRoom]   [0, 1, -0, 0]
+[19:57:01] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:57:01] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:57:01] [CornishRoom] Projection matrix:
+[19:57:01] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:57:01] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:57:01] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:57:01] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:57:01] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:57:01] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:57:08] [CornishRoom] ----------------------------------------
+[19:57:08] [CornishRoom] FRAME 4140
+[19:57:08] [CornishRoom] Scene: 24 vertices, 12 triangles
+[19:57:08] [CornishRoom] Camera position: (0, 0, 3.98372)
+[19:57:08] [CornishRoom] Camera rotation (degrees): 0.000000, -90.000000, 0.000000
+[19:57:08] [CornishRoom] Projection: Perspective
+[19:57:08] [CornishRoom] Lighting model: Blinn-Phong
+[19:57:08] [CornishRoom] FOV: 60.000000, near: 1.905256, far: 100.000000
+[19:57:08] [CornishRoom] Render mode: 2, depth test: ON, backface culling: OFF
+[19:57:08] [CornishRoom] Render time: 29.118500 ms
+[19:57:08] [CornishRoom] Model matrix:
+[19:57:08] [CornishRoom]   [0.829038, 0, 0.559193, 0]
+[19:57:08] [CornishRoom]   [0.40225, 0.694658, -0.59636, 0]
+[19:57:08] [CornishRoom]   [-0.388448, 0.71934, 0.575898, 0]
+[19:57:08] [CornishRoom]   [0, 0, 0, 1]
+[19:57:08] [CornishRoom] View matrix:
+[19:57:08] [CornishRoom]   [1, 0, 4.37114e-08, 0]
+[19:57:08] [CornishRoom]   [0, 1, -0, 0]
+[19:57:08] [CornishRoom]   [-4.37114e-08, 0, 1, 0]
+[19:57:08] [CornishRoom]   [1.74134e-07, -0, -3.98372, 1]
+[19:57:08] [CornishRoom] Projection matrix:
+[19:57:08] [CornishRoom]   [0.974279, 0, 0, 0]
+[19:57:08] [CornishRoom]   [0, 1.73205, 0, 0]
+[19:57:08] [CornishRoom]   [0, 0, -1.03885, -1]
+[19:57:08] [CornishRoom]   [0, 0, -3.88452, 0]
+[19:57:09] [CornishRoom] Frame presented; window framebuffer: 1440 x 900
+[19:57:09] [CornishRoom] Pixel conversion completed; non-dark pixels: 173357
+[19:57:14] [CornishRoom] SDL_EVENT_QUIT received
+[19:57:14] [CornishRoom] Application shutting down
+[19:57:14] [CornishRoom] Application closed
